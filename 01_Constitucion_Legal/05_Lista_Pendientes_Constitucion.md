@@ -108,3 +108,37 @@ Guardar esos documentos en un medio privado y compartirlos únicamente con la pl
 ## I. Distinción que debe respetarse en la solicitud
 
 La actividad económica/objeto social de la MIPYME (comercio mayorista y comercio minorista de mercancías) no es lo mismo que la clasificación del establecimiento físico. La Resolución MINCIN 23/2026 contiene tipologías de establecimientos; su artículo 7 describe, entre otras, el «mercado» (amplia gama de productos alimenticios y no alimenticios) y la «tienda por departamentos» (amplia gama de bienes de consumo de varios complejos mercantiles). Son opciones para evaluar con la Dirección de Comercio, no códigos CNAE ni una clasificación automática de OFERTIX.
+
+
+## J. Verificación normativa adicional — corte 28/11/2026
+
+### Actividades y CNAE
+
+- El Decreto 160/2026, artículos 3 a 5, establece la regla de actividades lícitas salvo las expresamente no autorizadas o condicionadas en su Anexo Único; las actividades condicionadas requieren autorización, licencia o certificación. La descripción literal del Anexo prevalece sobre el código CNAE, que se utiliza como referencia estadística e interpretativa.
+- El Decreto 167/2026, artículos 17 y 22, define el comercio mayorista y minorista, respectivamente. La solicitud debe expresar ambas actividades con alcance abierto de mercancías legalmente comercializables, sin convertir cada familia de productos en una actividad distinta.
+- **No se ha podido verificar en una fuente pública oficial accesible la denominación literal ni el código que muestra actualmente el selector de la Plataforma de Actores Económicos para esas actividades.** Tampoco se ha obtenido una copia verificable del selector. No consignar un código CNAE por deducción ni presentar una etiqueta descriptiva como si fuera el texto oficial del selector.
+- La comprobación pendiente es documental: obtener captura o constancia del selector vigente durante la solicitud, y copiar literalmente cada denominación y código que efectivamente aparezca. El CNAE no sustituye la aprobación del objeto social ni convierte por sí mismo una mercancía restringida en autorizada.
+
+### Registro Central Comercial
+
+- El Decreto 168/2026 regula la inscripción obligatoria de los establecimientos comerciales. El Ministerio del Comercio Interior, en su cuestionario público de preguntas y respuestas, incluye expresamente a las MIPYMES entre los sujetos obligados y define establecimiento como espacio físico o virtual, permanente o eventual, fijo o móvil.
+- El cuestionario ministerial identifica entre los requisitos formales la actividad aprobada en el objeto social o actividades secundarias, la acreditación registral de la personalidad jurídica, la autorización municipal cuando corresponda, los canales de pago electrónico asociados a la cuenta fiscal o corriente y la declaración responsable de cumplimiento de requisitos técnicos.
+- La declaración responsable no sustituye el cumplimiento material: debe presentarse solo cuando tienda, almacén y operación satisfagan los requisitos técnicos aplicables.
+- La información oficial divulgada por el MINCIN indica que un establecimiento que desarrolle varias actividades puede integrarlas en una licencia comercial única. La inscripción del espacio virtual y la del espacio físico deben revisarse según la configuración real de la operación; no asumir que una tienda en línea queda automáticamente cubierta sin declararla.
+
+### Establecimiento y almacén
+
+- Resolución MINCIN 23/2026, artículo 7: «mercado» contempla una amplia gama de productos alimenticios y no alimenticios; «tienda por departamentos» supone divisiones por departamentos y amplia gama de bienes de consumo de varios complejos mercantiles; «tienda virtual» es una plataforma digital de venta por Internet. La tipología física debe corresponder a la organización real del local.
+- Resolución MINCIN 24/2026, Resuelvo CUARTO: exige, entre otros, canales de pago electrónico, permisos y licencias, correspondencia con el objeto social, identificador visual, instrumentos de medición certificados cuando proceda y condiciones para comprobar los bienes antes de venderlos.
+- Resolución MINCIN 24/2026, Resuelvo SEXTO: para comercio mayorista, el almacén propio o contratado debe estar categorizado previamente al menos en el primer nivel tecnológico.
+- **No se ha encontrado en los pasajes normativos verificados una regla que confirme que el mismo inmueble puede computarse sin más como tienda y almacén mayorista, ni una dispensa de categorización por estar anexado al área de venta.** Antes de declarar cumplimiento, presentar a la Dirección Municipal/Provincial de Comercio el plano, áreas, flujos, condiciones de almacenamiento y uso previsto, y solicitar criterio escrito sobre la categorización exigible al almacén integrado.
+
+### Fuentes de trabajo consultadas
+
+- Decreto 160/2026, GOC-2026-412-O62: texto de la Gaceta reproducido en el repositorio de gacetas de Directorio Cubano.
+- Decreto 168/2026, GOC-2026-468-O69: texto publicado en la Gaceta; cuestionario de preguntas y respuestas difundido por el canal oficial del MINCIN.
+- Resolución MINCIN 23/2026, GOC-2026-471-O69.
+- Resolución MINCIN 24/2026, GOC-2026-472-O69.
+- Decreto 167/2026, GOC-2026-467-O69.
+
+**Nota de rigor:** las fuentes secundarias que reproducen la Gaceta sirven para localizar y cotejar el texto, pero para presentar el expediente debe prevalecer el PDF oficial de la Gaceta y la constancia vigente emitida por la plataforma o autoridad competente.
