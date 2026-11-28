@@ -15,7 +15,7 @@ Repositorio central de planificación, constitución, cumplimiento legal y opera
 
 ## Cómo usar este repositorio
 
-1. Consultar primero [el control documental](00_Control_Documental/README.md).
+1. Consultar primero [el control documental](00_Control_Documental/README.md) y el [inventario de documentos y pendientes de descarga](00_Control_Documental/Inventario_y_Pendientes_de_Descarga.md).
 2. Consultar [el registro de legislación](02_Legislacion_Cubana/Registro_de_Normas.md) antes de tomar decisiones regulatorias.
 3. Mantener los documentos con uno de estos estados: **BORRADOR**, **EN_REVISION**, **APROBADO** o **PRESENTADO**.
 4. Registrar para cada norma su número, fecha, Gaceta, identificador GOC, enlace al original oficial, modificaciones, vigencia verificada y fecha de revisión.
@@ -36,7 +36,7 @@ Repositorio central de planificación, constitución, cumplimiento legal y opera
 
 ## Advertencia jurídica
 
-La legislación cubana cambia y puede ser modificada, derogada o concordada. El registro jurídico de este repositorio es una herramienta de trabajo, no un dictamen legal. La fuente primaria de publicación es la [Gaceta Oficial de la República de Cuba](https://www.gacetaoficial.gob.cu/). Toda norma marcada como **PENDIENTE DE ORIGINAL OFICIAL** requiere localizar y archivar su PDF oficial antes de considerarla documentalmente verificada.
+La legislación cubana cambia y puede ser modificada, derogada o concordada. El registro jurídico de este repositorio es una herramienta de trabajo, no un dictamen legal. La fuente primaria de publicación es la [Gaceta Oficial de la República de Cuba](https://www.gacetaoficial.gob.cu/). El repositorio ya contiene siete PDF de Gacetas (2024-O78 y 2026-ES12, O62, O69, O71, O83 y O95). Falta, entre otros, la Gaceta Ordinaria 78/2026 con el nuevo Código de Trabajo y su régimen sancionador. Consultar el inventario de pendientes; tener un PDF archivado no equivale a haber cotejado su vigencia y alcance.
 
 ## Última actualización
 
