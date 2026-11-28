@@ -196,3 +196,16 @@ Estos pasajes también requieren cotejo final con el PDF oficial y sus anexos.
 - Decreto 167/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-167-de-2026-de-consejo-de-ministros
 - Resolución MINCIN 15/2026: https://www.cibercuba.com/s/gacetaoficial/resolucion-15-de-2026-de-ministerio-del-comercio-interior
 - Resolución MINCIN 24/2026: https://www.cibercuba.com/s/gacetaoficial/resolucion-24-de-2026-de-ministerio-del-comercio-interior
+
+
+## 12. Alcance abierto del objeto social y denominación del selector
+
+**Decisión del socio único:** OFERTIX solicitará comercio mayorista y comercio minorista con alcance general, para comercializar todas las categorías y tipos de mercancías cuya venta esté legalmente permitida a las MIPYMES privadas en Cuba. No se desea limitar voluntariamente el objeto social a las familias de productos enumeradas en esta matriz. Las tablas de mercancías son instrumentos de control por SKU y ejemplos no exhaustivos; no constituyen un catálogo cerrado del negocio.
+
+**Denominaciones jurídicas que sí pueden emplearse como descripción de trabajo:** «comercio mayorista» y «comercio minorista/venta minorista de mercancías», en correspondencia con las modalidades definidas en los artículos 17 y 22 del Decreto 167/2026. La venta a distancia y el comercio electrónico se documentan como modalidades/canales regulados por los artículos 26 y 27, sin asumir que sean una tercera actividad autónoma.
+
+**Límite de verificación:** no se ha obtenido una copia pública verificable del selector/nomenclador que actualmente muestra la Plataforma de Actores Económicos. Por ello, no se asigna un código CNAE ni se afirma que la expresión «mercancías variadas» sea el nombre oficial de una actividad. Antes de presentar, se debe abrir el selector de la plataforma y transcribir literalmente las opciones disponibles, o solicitar criterio escrito al Instituto Nacional de Actores Económicos no Estatales/Dirección de Desarrollo Municipal. No inventar códigos ni escoger una actividad por similitud nominal.
+
+**Actualización normativa:** la Resolución MINCIN 15/2026, publicada en la Gaceta Oficial No. 69 Ordinaria de 28-08-2026, derogó expresamente las Resoluciones 56/2024 y 18/2025. Estas últimas no deben citarse como restricciones vigentes del comercio mayorista. La Resolución 15/2026 no es por sí sola una licencia ni una autorización universal de mercancías; la operación queda sujeta al Decreto 160/2026, Decreto 167/2026, licencia comercial, Registro Central Comercial y requisitos específicos de cada producto y establecimiento.
+
+**Requisito mayorista del establecimiento:** la Resolución MINCIN 24/2026, Resuelvo SEXTO, exige que el almacén propio o contratado esté categorizado previamente, al menos en el primer nivel tecnológico. El local compartido tienda/almacén debe validarse con la autoridad registral y de comercio antes de asumir que satisface este requisito.
