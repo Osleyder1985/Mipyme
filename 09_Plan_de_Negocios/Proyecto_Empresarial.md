@@ -26,6 +26,10 @@ La operación combinará:
 - Venta mayorista, condicionada al cumplimiento de los requisitos de comercio y almacén.
 - Promoción, recepción de pedidos y venta por canales digitales, con medios de pago y documentación comercial conformes.
 
+## 3A. Actividades comerciales propuestas
+
+Se propone estructurar el objeto social en torno a comercio interior mayorista y minorista de mercancías variadas. La venta digital funcionará como canal asociado, sujeta a los requisitos aplicables. La redacción de trabajo y sus límites están en [Propuesta de actividades y objeto social](../01_Constitucion_Legal/01_Propuesta_Actividades_y_Objeto_Social.md). Las familias de productos y controles previos a la compra se desarrollan en [Matriz de productos y restricciones](../07_Tienda_Almacen/Matriz_Productos_y_Restricciones.md). Esta propuesta no sustituye la aprobación administrativa ni las licencias comerciales.
+
 ## 4. Abastecimiento
 
 **Etapa 1:** compras en Cuba a proveedores y canales legalmente habilitados. Conservar contratos, facturas, comprobantes y documentos que acrediten la procedencia lícita de los productos.
