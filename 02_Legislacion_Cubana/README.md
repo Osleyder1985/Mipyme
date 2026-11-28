@@ -26,3 +26,8 @@ Fuente primaria: https://www.gacetaoficial.gob.cu/
 - Protección al consumidor, calidad, metrología e inocuidad cuando corresponda.
 - Uso del inmueble, ordenamiento territorial, higiene y protección contra incendios.
 - Comercio electrónico y protección de datos, en lo que resulte aplicable.
+
+
+## Fichas de normas
+
+Las fichas de lectura están en [Normas/](Normas/) y el inventario general en [Registro_de_Normas.md](Registro_de_Normas.md). Estas fichas resumen información y enlazan fuentes de localización; no sustituyen los originales oficiales de la Gaceta.
