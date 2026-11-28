@@ -42,8 +42,8 @@ La edición 69/2026 identifica que el Decreto 167/2026 deroga, entre otras, el D
 
 ## Próximas comprobaciones
 
-- [ ] Obtener el PDF oficial de la Gaceta 69/2026.
-- [ ] Leer íntegramente Decreto 167 y Decreto 168.
+- [ ] Cotejar el PDF archivado de la Gaceta 69/2026 con el sumario y texto oficial.
+- [ ] Leer íntegramente Decreto 167 y Decreto 168 y cotejar sus artículos con las fichas.
 - [ ] Leer Resoluciones 15, 23, 24 y 25 del MINCIN.
 - [ ] Confirmar ante la Dirección Municipal/Provincial de Comercio de Camagüey el procedimiento práctico aplicable al establecimiento concreto.
 - [ ] Completar la matriz de mercancías una vez definido el surtido.
