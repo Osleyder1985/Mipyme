@@ -100,5 +100,6 @@ Usar nombres descriptivos, sin nombres genéricos como `documento_final2` o `nue
 ### Expediente de constitución en preparación
 - [Ficha base de solicitud](../01_Constitucion_Legal/02_Ficha_Base_Solicitud.md)
 - [Modelo de declaración sobre antecedentes penales](../01_Constitucion_Legal/03_Modelo_Declaracion_Antecedentes_Penales.md)
+- [Propuesta de denominación social e identidad comercial](../01_Constitucion_Legal/06_Propuesta_Denominacion_Social_y_Marca.md)
 - [Proyecto de estatutos sociales — borrador](../01_Constitucion_Legal/04_Proyecto_Estatutos_Sociales_Borrador.md)
 - [Lista de control y pendientes](../01_Constitucion_Legal/05_Lista_Pendientes_Constitucion.md)
