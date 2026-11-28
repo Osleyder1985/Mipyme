@@ -28,7 +28,8 @@ Esta matriz sirve para planificar el surtido. No sustituye una licencia, autoriz
 | Juguetes | Juguetes y artículos recreativos | Por verificar | Seguridad, edad recomendada, etiquetado y certificaciones aplicables |
 | Deportes | Accesorios y equipos deportivos | Por verificar | Seguridad, especificaciones y procedencia |
 | Automoción | Accesorios y repuestos | Por verificar / condicionado según artículo | Homologación o certificación si corresponde; excluir artículos restringidos |
-| Alimentos y bebidas no alcohólicas | Alimentos envasados y productos de consumo | Condicionado según producto | Requisitos sanitarios, registro, etiquetado, almacenamiento, fechas y trazabilidad |
+| Alimentos y bebidas no alcohólicas | Alimentos envasados, conservas, productos secos, bebidas no alcohólicas y productos refrigerados | Condicionado según producto | Requisitos sanitarios, habilitación del establecimiento, registro/autorización cuando aplique, etiquetado, fechas, trazabilidad, agua/higiene, control de plagas y almacenamiento |
+| Bebidas alcohólicas | Cervezas, vinos y otras bebidas alcohólicas | No incorporar al catálogo hasta confirmar expresamente habilitación y condiciones | Verificar régimen específico de comercialización, licencias, horarios/condiciones, proveedores, almacenamiento, impuestos y restricciones de venta; no asumir que la licencia comercial general basta |
 | Jardinería | Herramientas y accesorios | Por verificar | Procedencia; revisar por separado sustancias químicas y productos fitosanitarios |
 | Productos de salud | Insumos, dispositivos, medicamentos y otros productos sanitarios | Condicionado; no incorporar al surtido general sin dictamen | Autoridad sanitaria, registros, licencias y condiciones especiales |
 | Metales y minerales | Metales, minerales y artículos comprendidos en regulación especial | Condicionado | Autorización y normativa sectorial |
@@ -37,7 +38,20 @@ Esta matriz sirve para planificar el surtido. No sustituye una licencia, autoriz
 | Medios de transporte | Vehículos y medios comprendidos en la categoría regulada | Condicionado | Autorización y régimen especial |
 | Seguridad y protección física | Equipos y medios de seguridad | Condicionado | Comprobar quién puede adquirirlos y bajo qué habilitación |
 
-## 3. Exclusiones y alertas del Decreto 160/2026
+## 3. Requisitos especiales para alimentos y bebidas
+
+Antes de incorporar alimentos o bebidas al surtido, confirmar con las autoridades sanitarias y comerciales competentes los requisitos aplicables a la persona jurídica, al establecimiento, al almacén, al transporte y a cada categoría de producto. La autorización comercial general no sustituye los controles sanitarios.
+
+- Comprar únicamente a proveedores legalmente habilitados y conservar factura, contrato, comprobante de pago y documentos de trazabilidad.
+- Comprobar registro, autorización sanitaria, etiquetado y certificaciones cuando correspondan al producto.
+- Controlar lote, fecha de fabricación, vencimiento, integridad del envase y condiciones de conservación.
+- Mantener limpieza, higiene, control de plagas, agua segura y separación de productos incompatibles.
+- Para productos refrigerados o congelados, disponer de equipos adecuados, monitoreo y registros de temperatura, transporte con cadena de frío y un procedimiento ante interrupciones eléctricas.
+- Separar alimentos de sustancias químicas, combustibles, plaguicidas y mercancías que puedan contaminarlos.
+- No vender productos vencidos, alterados, sin identificación o cuya procedencia no pueda acreditarse.
+- Las bebidas alcohólicas se mantendrán fuera del catálogo inicial hasta confirmar por escrito su régimen de autorización, licencias y condiciones de comercialización.
+
+## 4. Exclusiones y alertas del Decreto 160/2026
 
 Según el Anexo Único, Sección F:
 
@@ -48,7 +62,7 @@ Según el Anexo Único, Sección F:
 
 La Sección F permite el comercio mayorista de los productos autorizados a las MIPYMES y CNA, pero no a trabajadores por cuenta propia. Esto no elimina las licencias ni las restricciones sectoriales.
 
-## 4. Ficha que debe completarse para cada producto/SKU
+## 5. Ficha que debe completarse para cada producto/SKU
 
 | Campo | Dato que debe registrarse |
 |---|---|
@@ -68,7 +82,7 @@ La Sección F permite el comercio mayorista de los productos autorizados a las M
 | Decisión | No comprar / pendiente / aprobado para compra / habilitado para venta |
 | Responsable y fecha | Quién verificó y cuándo |
 
-## 5. Procedimiento obligatorio antes de comprar
+## 6. Procedimiento obligatorio antes de comprar
 
 1. Identificar exactamente el producto, modelo, composición y uso.
 2. Revisar el Decreto 160/2026 y el resto de normas sectoriales aplicables.
@@ -79,7 +93,7 @@ La Sección F permite el comercio mayorista de los productos autorizados a las M
 7. Registrar la decisión documental antes de emitir el pedido o pagar.
 8. No recibir ni vender mercancías que no hayan superado estas verificaciones.
 
-## 6. Base normativa de partida
+## 7. Base normativa de partida
 
 - Decreto 160/2026, GOC-2026-412-O62, Anexo Único, Sección F.
 - Decreto 167/2026, GOC-2026-467-O69.
