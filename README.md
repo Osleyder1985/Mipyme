@@ -36,8 +36,8 @@ Repositorio central de planificación, constitución, cumplimiento legal y opera
 
 ## Advertencia jurídica
 
-La legislación cubana cambia y puede ser modificada, derogada o concordada. El registro jurídico de este repositorio es una herramienta de trabajo, no un dictamen legal. La fuente primaria de publicación es la [Gaceta Oficial de la República de Cuba](https://www.gacetaoficial.gob.cu/). El repositorio ya contiene siete PDF de Gacetas (2024-O78 y 2026-ES12, O62, O69, O71, O83 y O95). Falta, entre otros, la Gaceta Ordinaria 78/2026 con el nuevo Código de Trabajo y su régimen sancionador. Consultar el inventario de pendientes; tener un PDF archivado no equivale a haber cotejado su vigencia y alcance.
+La legislación cubana cambia y puede ser modificada, derogada o concordada. El registro jurídico de este repositorio es una herramienta de trabajo, no un dictamen legal. La fuente primaria de publicación es la [Gaceta Oficial de la República de Cuba](https://www.gacetaoficial.gob.cu/). El repositorio ya contiene ocho PDF de Gacetas (2024-O78 y 2026-ES12, O62, O69, O71, O78, O83 y O95). La Gaceta 78/2026 incluye el nuevo Código de Trabajo y normas complementarias laborales. Falta, entre otras, la Gaceta Ordinaria 73/2026, relevante para facultades y nomenclaturas de importación/exportación. Consultar el inventario de pendientes; tener un PDF archivado no equivale a haber cotejado su vigencia y alcance.
 
 ## Última actualización
 
-28 de noviembre de 2026.
+28 de noviembre de 2026 (revisión del árbol del repositorio y actualización de inventario).
