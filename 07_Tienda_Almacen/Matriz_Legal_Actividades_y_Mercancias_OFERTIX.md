@@ -1,6 +1,6 @@
 # Matriz legal de actividades y mercancías — OFERTIX
 
-**Estado:** MATRIZ PRELIMINAR DE VERIFICACIÓN — NO ES AUTORIZACIÓN PARA OPERAR  
+**Estado:** MATRIZ PRELIMINAR CON COTEJO DE PASAJES — NO ES AUTORIZACIÓN PARA OPERAR  
 **Corte:** 28-11-2026  
 **Proyecto:** MIPYME privada, comercio físico, almacén y canal digital, Camagüey.
 
@@ -15,18 +15,44 @@ Esta matriz separa:
 
 **No se asignan códigos CNAE, denominaciones oficiales literales ni números de artículos que no hayan sido cotejados directamente con la Gaceta Oficial.** Los resúmenes existentes en el repositorio reconocen que el cotejo integral de los PDF sigue pendiente. Por tanto, los estados «pendiente» no deben interpretarse como permiso tácito.
 
+## 1A. Pasajes normativos cotejados en copias PDF de las Gacetas
+
+Se consultaron copias PDF de las ediciones completas identificadas como Gaceta Oficial Ordinaria 62/2026 y 69/2026. Las copias consultadas reproducen la edición oficial y permiten leer los pasajes siguientes; los PDF que ya están archivados en el repositorio todavía deben compararse archivo por archivo (integridad, páginas y correspondencia). Las copias de lectura consultadas están alojadas por un tercero, no en el dominio oficial de la Gaceta. Por eso este cotejo textual mejora la matriz, pero no equivale a una certificación emitida por el MINJUS ni sustituye la confirmación administrativa.
+
+### Decreto 160/2026 — GOC-2026-412-O62
+
+- **Artículo 3.1:** los actores económicos no estatales pueden ejercer cualquier actividad económica lícita, excepto las identificadas como no autorizadas o condicionadas en el Anexo Único.
+- **Artículo 3.2:** las actividades no comprendidas en el Anexo Único se consideran permitidas, sin perjuicio de autorizaciones, licencias, certificaciones o límites establecidos por otras disposiciones.
+- **Artículo 4:** distingue prohibición absoluta, actividad no autorizada a actores no estatales, actividad no autorizada a trabajadores por cuenta propia (admisible para empresas privadas, MIPYMES privadas y CNA) y actividad autorizable o condicionada.
+- **Artículo 5.1 y 5.2:** la interpretación es literal, sin analogía ni extensión; la descripción del Anexo prevalece sobre el código CNAE, que es referencia estadística e interpretativa.
+- **Anexo Único, Sección F, numeral 25:** «El comercio al por mayor de los productos autorizados en esta sección, es una actividad no autorizada a los trabajadores por cuenta propia». El propio numeral establece prohibición absoluta para la venta de armas de fuego, neumáticas, sus accesorios y municiones; y somete el comercio de otros productos restringidos de salud, sellos y monedas, medios no tripulados, medios de transporte, metales y minerales a las normas especiales de cada materia. Para medios de seguridad y protección física, el texto limita la venta autorizable a las entidades subcontratadas a través de empresas de seguridad y protección.
+- **Anexo Único, Sección F, numeral 26:** la venta al por mayor de tabaco torcido y en rama no está autorizada a actores económicos no estatales.
+- **Anexo Único, Sección D, numeral 21:** se refiere a transmisión, distribución y comercialización de energía eléctrica por la red nacional y a generación con fuentes renovables. **No es una autorización de venta minorista de paneles, inversores o baterías**; esa comercialización de equipos debe analizarse como comercio de mercancías.
+
+### Decreto 167/2026 — GOC-2026-467-O69
+
+- **Artículo 2.2:** identifica como actividades comerciales reguladas el comercio mayorista, la venta minorista de mercancías, los servicios gastronómicos y determinados servicios personales, técnicos comerciales y de uso doméstico.
+- **Artículo 6:** el comercio interior se ejerce por comercializadores debidamente autorizados, conforme a las disposiciones del MINCIN y en correspondencia con las actividades mercantiles que desarrollan.
+- **Artículo 15, inciso a):** reconoce el derecho de los comercializadores a establecer tipos de comercio al por menor o al por mayor, en correspondencia con el objeto social o la actividad comercial.
+- **Artículo 17:** define el comercio mayorista como la venta de mercancía de producción nacional o importada, al detalle o al mayoreo, con destino a personas naturales, jurídicas y otras entidades, para aprovisionamiento comercial, incorporación a procesos productivos, transformación o posterior reventa.
+- **Artículo 22:** define el comercio minorista como venta de mercancías de producción nacional o importación destinada al consumidor final para satisfacer necesidades propias, sin reventa ni transformación destinada al mercado.
+- **Artículos 26.1 y 26.2:** consideran modalidades de venta las realizadas fuera del establecimiento —a distancia, automáticas, ambulantes o no sedentarias y ofertas/promociones— y permiten simultanear modalidades en un establecimiento.
+- **Artículo 27:** reconoce como técnicas de venta a distancia los catálogos, tiendas en línea, ventas por teléfono, medios de difusión masiva y medios digitales e impresos.
+
+**Conclusión jurídica limitada:** para OFERTIX corresponde solicitar que el objeto social y la autorización comercial contemplen las dos modalidades de comercio interior (mayorista y minorista), si la autoridad de constitución las aprueba. La venta digital se documenta como modalidad de comercialización de los artículos 26 y 27, no como una tercera actividad económica independiente a partir de estos artículos.
+
 ## 2. Actividades comerciales que deben solicitarse/confirmarse
 
 | Elemento | Qué necesita OFERTIX | Fundamento documental localizado | Estado |
 |---|---|---|---|
-| Comercio mayorista | Facultad para comprar y vender mercancías autorizadas a clientes comerciales y demás destinatarios permitidos por la norma | Decreto 167/2026, GOC-2026-467-O69; Resolución MINCIN 15/2026, GOC-2026-470-O69; Decreto 160/2026, GOC-2026-412-O62 | **Pendiente de transcripción literal y cotejo de artículos/anexos** |
-| Comercio minorista | Facultad para vender mercancías autorizadas al consumidor final | Decreto 167/2026, GOC-2026-467-O69; Resoluciones MINCIN 23/2026 y 24/2026, GOC-2026-471/472-O69 | **Pendiente de transcripción literal y cotejo** |
-| Venta a distancia/digital | Usar canales digitales como forma de comercialización, en correspondencia con las actividades aprobadas | Decreto 167/2026, GOC-2026-467-O69; requisitos comerciales y técnicos aplicables | **Pendiente de cotejar alcance literal; no tratar como actividad autónoma** |
+| Comercio mayorista | Modalidad de comercio interior definida en el artículo 17 del Decreto 167/2026; debe constar en el objeto social/actividad aprobada y en la habilitación comercial correspondiente | Decreto 167/2026, arts. 6, 15(a) y 17; Decreto 160/2026, Anexo Único, Sección F, numeral 25 | **Pasaje cotejado en copia PDF de GOC-2026-O69/O62; falta cotejo binario/página a página de los PDF archivados y confirmación de la autoridad** |
+| Comercio minorista | Modalidad de comercio interior definida en el artículo 22 del Decreto 167/2026; venta al consumidor final para necesidades propias | Decreto 167/2026, arts. 6, 15(a) y 22; Resoluciones MINCIN 23 y 24/2026 | **Pasaje cotejado en copia PDF de GOC-2026-O69; falta cotejo de las resoluciones y confirmación administrativa** |
+| Venta a distancia/digital | Modalidad de comercialización: catálogos, tiendas en línea, teléfono y medios de difusión masiva, digitales e impresos | Decreto 167/2026, arts. 26 y 27 | **Pasaje cotejado en copia PDF de GOC-2026-O69; no se presenta como tercera actividad autónoma** |
 | Establecimiento físico | Clasificar el local según el clasificador oficial y las características reales del surtido | Resolución MINCIN 23/2026, GOC-2026-471-O69 | **Pendiente de identificar categoría exacta** |
 | Almacén para mayorista | Cumplir categorización y condiciones técnicas que correspondan al almacén propio o contratado | Resolución MINCIN 24/2026, GOC-2026-472-O69 | **Pendiente de cotejar literalmente resuelvos y anexos** |
 | Registro/licencia comercial | Inscribir/habilitar el establecimiento y las actividades según el régimen aplicable | Decreto 168/2026, GOC-2026-468-O69; Resoluciones MINCIN 24 y 25/2026 | **Pendiente de confirmar procedimiento territorial, documentos y vigencia** |
 
-**Importante:** no se debe copiar a la solicitud una denominación supuestamente oficial tomada de esta tabla. La redacción oficial y los números de artículo se incorporarán solo después de cotejar el PDF oficial, incluyendo anexos y disposiciones finales.
+**Importante:** los artículos 17 y 22 describen las modalidades mayorista y minorista; no son por sí mismos una transcripción del nomenclador de actividades económicas ni certifican un código CNAE. La denominación que se introduzca en la solicitud debe coincidir con el campo/selector y nomenclador que utilice la plataforma de constitución y ser aceptada por el Instituto competente.
 
 ## 3. Matriz de familias de mercancías
 
@@ -34,11 +60,11 @@ Los términos «posible inclusión» describen únicamente la intención comerci
 
 | Familia / productos | Alcance comercial que se desea | Norma o control que debe revisarse | Estado documental y decisión provisional |
 |---|---|---|---|
-| Paneles solares y módulos fotovoltaicos | Venta minorista y mayorista de paneles/módulos | Decreto 160/2026 y anexo; régimen técnico/eléctrico; normas de importación, aduana, etiquetado y seguridad | **Pendiente**. No se ha verificado una autorización específica ni una prohibición general. No comprar para reventa hasta confirmar requisitos y clasificación exacta. |
-| Inversores, convertidores y controladores | Venta de equipos y accesorios de sistemas fotovoltaicos/eléctricos | Decreto 160/2026 y anexo; seguridad eléctrica, compatibilidad, certificación y garantía; régimen de importación si aplica | **Pendiente**. Revisar modelo y características técnicas. |
-| Baterías y acumuladores | Venta de baterías estacionarias, solares, automotrices y otras | Decreto 160/2026 y anexo; clasificación por química/tipo; almacenamiento, transporte, seguridad, residuos y etiquetado | **Pendiente**. No tratar todas las baterías como una categoría única; verificar cada tipo. |
-| Piezas y accesorios de motocicletas | Repuestos, componentes y accesorios | Decreto 160/2026 y anexo; comprobar que el artículo no esté incluido en categorías restringidas; requisitos técnicos/seguridad y procedencia | **Pendiente**. Separar repuestos de vehículos completos y de artículos sujetos a control especial. |
-| Piezas y accesorios de automóviles | Repuestos, componentes y accesorios | Decreto 160/2026 y anexo; requisitos técnicos, seguridad, identificación, garantía y procedencia | **Pendiente**. Verificar cada tipo de pieza; no equiparar automáticamente a comercialización de vehículos. |
+| Paneles solares y módulos fotovoltaicos | Venta minorista y mayorista de paneles/módulos | Decreto 160/2026 y anexo; régimen técnico/eléctrico; normas de importación, aduana, etiquetado y seguridad | **Sin prohibición específica identificada en el numeral 25 de la Sección F para la venta ordinaria de paneles**; esto no constituye permiso positivo. Verificar normas técnicas, seguridad eléctrica, procedencia y requisitos de comercialización/importación antes de vender. |
+| Inversores, convertidores y controladores | Venta de equipos y accesorios de sistemas fotovoltaicos/eléctricos | Decreto 160/2026 y anexo; seguridad eléctrica, compatibilidad, certificación y garantía; régimen de importación si aplica | **Sin prohibición específica identificada en el numeral 25 de la Sección F para la venta ordinaria de inversores**; no equivale a habilitación. Revisar modelo, certificaciones y requisitos técnicos. |
+| Baterías y acumuladores | Venta de baterías estacionarias, solares, automotrices y otras | Decreto 160/2026 y anexo; clasificación por química/tipo; almacenamiento, transporte, seguridad, residuos y etiquetado | **Sin prohibición específica identificada en el numeral 25 de la Sección F para la venta ordinaria de baterías**; no equivale a habilitación. Separar química, capacidad y uso; verificar seguridad, almacenamiento, transporte y residuos. |
+| Piezas y accesorios de motocicletas | Repuestos, componentes y accesorios | Decreto 160/2026 y anexo; comprobar que el artículo no esté incluido en categorías restringidas; requisitos técnicos/seguridad y procedencia | **No aparece una prohibición específica a la venta de repuestos ordinarios en el numeral 25**. No confundir repuestos con venta de vehículos completos ni con fabricación/ensamblaje de motocicletas. Verificar cada pieza y cualquier restricción sectorial. |
+| Piezas y accesorios de automóviles | Repuestos, componentes y accesorios | Decreto 160/2026 y anexo; requisitos técnicos, seguridad, identificación, garantía y procedencia | **No aparece una prohibición específica a la venta de repuestos ordinarios en el numeral 25**. No confundir repuestos con comercialización de medios de transporte completos; verificar cada pieza y cualquier restricción sectorial. |
 | Vehículos completos y medios de transporte | No incluidos en la autorización comercial presumida de repuestos | Decreto 160/2026 y régimen especial aplicable a medios de transporte | **No incorporar sin dictamen previo**. Verificar si la categoría está condicionada/reservada y qué autorización corresponde. |
 | Ferretería y herramientas | Herramientas manuales, tornillería, herrajes y artículos de ferretería | Decreto 160/2026 y anexo; seguridad, etiquetado, metrología cuando corresponda y procedencia | **Pendiente por SKU**. |
 | Equipos eléctricos y electrodomésticos | Equipos domésticos y accesorios eléctricos | Decreto 160/2026 y anexo; seguridad eléctrica, certificaciones, garantía y servicio posventa | **Pendiente por SKU**. |
@@ -52,8 +78,8 @@ Los términos «posible inclusión» describen únicamente la intención comerci
 | Alimentos refrigerados/congelados | Solo productos industriales envasados y cerrados, si se aprueba ampliación | Normativa sanitaria, cadena de frío, transporte, equipos y registros de temperatura | **No incorporar inicialmente** hasta validar instalaciones y permisos. |
 | Bebidas alcohólicas | No incluidas en surtido inicial | Decreto 160/2026 y régimen sectorial específico | **No incorporar** hasta confirmación escrita de habilitación y condiciones. |
 | Medicamentos, productos sanitarios y otros productos de salud | No incluidos como mercancía general | Decreto 160/2026 y regulación sanitaria sectorial | **No incorporar sin autorización específica**. |
-| Armas, municiones y artículos comprendidos en prohibiciones | Excluidos | Decreto 160/2026, Anexo Único, Sección F (referencia a cotejar en el PDF) | **Excluir**. La ficha normativa del repositorio identifica prohibición absoluta para armas de fuego, armas neumáticas, sus accesorios y municiones; cotejo literal pendiente. |
-| Tabaco torcido y en rama / productos sujetos a reserva | No se incluyen en el surtido proyectado | Decreto 160/2026, Anexo Único, Sección F; normas sectoriales | **Excluir del comercio mayorista privado hasta cotejo y dictamen**. La ficha identifica reserva estatal para tabaco torcido y en rama. |
+| Armas, municiones y artículos comprendidos en prohibiciones | Excluidos | Decreto 160/2026, Anexo Único, Sección F (referencia a cotejar en el PDF) | **Excluir**. El numeral 25 de la Sección F declara prohibición absoluta para la venta de armas de fuego, neumáticas, sus accesorios y municiones. |
+| Tabaco torcido y en rama / productos sujetos a reserva | No se incluyen en el surtido proyectado | Decreto 160/2026, Anexo Único, Sección F; normas sectoriales | **Excluir del comercio mayorista de OFERTIX**: el numeral 26 lo califica como no autorizado a actores económicos no estatales. |
 | Drones, medios no tripulados, metales/minerales, sellos/monedas y medios de seguridad | No incluidos en surtido inicial | Decreto 160/2026, Anexo Único, Sección F y normas sectoriales | **No incorporar sin verificación individual y autorización correspondiente**. |
 
 ## 4. Condiciones generales para todas las mercancías
@@ -113,9 +139,9 @@ Los archivos PDF están en [Gacetas archivadas](../02_Legislacion_Cubana/Gacetas
 
 ## 8. Comprobaciones jurídicas pendientes antes de cerrar la matriz
 
-- [ ] Abrir y cotejar el PDF oficial del Decreto 160/2026, identificar literalmente cada entrada aplicable del Anexo Único y transcribir la Sección F pertinente.
+- [x] Consultar una copia PDF completa de la Gaceta 62/2026 y cotejar los artículos 3, 4 y 5 y el Anexo Único, Sección F, numerales 25 y 26. Pendiente comparar esa copia con el PDF archivado en el repositorio y confirmar vigencia en fuente oficial.
 - [ ] Confirmar la literalidad, alcance y destinatarios de la entrada relativa al comercio mayorista y minorista en el Anexo.
-- [ ] Cotejar el texto íntegro del Decreto 167/2026 y anotar los artículos correctos para mayorista, minorista y ventas a distancia.
+- [x] Consultar una copia PDF completa de la Gaceta 69/2026 y cotejar los artículos 2, 6, 15, 17, 22, 26 y 27 del Decreto 167/2026. Pendiente comparar esa copia con el PDF archivado en el repositorio.
 - [ ] Cotejar íntegramente las Resoluciones MINCIN 15, 23, 24 y 25/2026, incluidos anexos y disposiciones finales.
 - [ ] Confirmar con la Dirección Municipal de Desarrollo y la Dirección de Comercio competentes en Camagüey la formulación que debe introducirse en la solicitud.
 - [ ] Obtener criterio de las autoridades sectoriales sobre paneles, inversores, baterías y repuestos concretos.
