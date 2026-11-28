@@ -28,7 +28,7 @@ Esta matriz sirve para planificar el surtido. No sustituye una licencia, autoriz
 | Juguetes | Juguetes y artículos recreativos | Por verificar | Seguridad, edad recomendada, etiquetado y certificaciones aplicables |
 | Deportes | Accesorios y equipos deportivos | Por verificar | Seguridad, especificaciones y procedencia |
 | Automoción | Accesorios y repuestos | Por verificar / condicionado según artículo | Homologación o certificación si corresponde; excluir artículos restringidos |
-| Alimentos y bebidas no alcohólicas | Alimentos envasados, conservas, productos secos, bebidas no alcohólicas y productos refrigerados | Condicionado según producto | Requisitos sanitarios, habilitación del establecimiento, registro/autorización cuando aplique, etiquetado, fechas, trazabilidad, agua/higiene, control de plagas y almacenamiento |
+| Alimentos y bebidas no alcohólicas | Solo productos envasados o empaquetados de origen, cerrados y listos para la venta; inicialmente priorizar productos de conservación a temperatura ambiente | Condicionado según producto | Requisitos sanitarios, habilitación del establecimiento, registro/autorización cuando aplique, etiquetado, fechas, trazabilidad, higiene, control de plagas y almacenamiento |
 | Bebidas alcohólicas | Cervezas, vinos y otras bebidas alcohólicas | No incorporar al catálogo hasta confirmar expresamente habilitación y condiciones | Verificar régimen específico de comercialización, licencias, horarios/condiciones, proveedores, almacenamiento, impuestos y restricciones de venta; no asumir que la licencia comercial general basta |
 | Jardinería | Herramientas y accesorios | Por verificar | Procedencia; revisar por separado sustancias químicas y productos fitosanitarios |
 | Productos de salud | Insumos, dispositivos, medicamentos y otros productos sanitarios | Condicionado; no incorporar al surtido general sin dictamen | Autoridad sanitaria, registros, licencias y condiciones especiales |
@@ -38,7 +38,9 @@ Esta matriz sirve para planificar el surtido. No sustituye una licencia, autoriz
 | Medios de transporte | Vehículos y medios comprendidos en la categoría regulada | Condicionado | Autorización y régimen especial |
 | Seguridad y protección física | Equipos y medios de seguridad | Condicionado | Comprobar quién puede adquirirlos y bajo qué habilitación |
 
-## 3. Requisitos especiales para alimentos y bebidas
+## 3. Alcance y requisitos especiales para alimentos y bebidas
+
+**Alcance decidido para la etapa inicial:** comercializar exclusivamente alimentos y bebidas no alcohólicas que lleguen envasados o empaquetados de origen, cerrados y listos para la venta. La empresa no elaborará, cocinará, preparará, transformará, cortará, mezclará, fraccionará ni reenvasará alimentos. Tampoco venderá alimentos frescos a granel o sin envase. No se abrirán envases para dividir su contenido ni se alterará el etiquetado original. Cualquier ampliación futura requerirá evaluación y actualización previa de permisos, instalaciones y procedimientos.
 
 Antes de incorporar alimentos o bebidas al surtido, confirmar con las autoridades sanitarias y comerciales competentes los requisitos aplicables a la persona jurídica, al establecimiento, al almacén, al transporte y a cada categoría de producto. La autorización comercial general no sustituye los controles sanitarios.
 
@@ -46,8 +48,8 @@ Antes de incorporar alimentos o bebidas al surtido, confirmar con las autoridade
 - Comprobar registro, autorización sanitaria, etiquetado y certificaciones cuando correspondan al producto.
 - Controlar lote, fecha de fabricación, vencimiento, integridad del envase y condiciones de conservación.
 - Mantener limpieza, higiene, control de plagas, agua segura y separación de productos incompatibles.
-- Para productos refrigerados o congelados, disponer de equipos adecuados, monitoreo y registros de temperatura, transporte con cadena de frío y un procedimiento ante interrupciones eléctricas.
-- Separar alimentos de sustancias químicas, combustibles, plaguicidas y mercancías que puedan contaminarlos.
+- La prioridad inicial será mercancía envasada estable a temperatura ambiente. Si posteriormente se propone vender productos de fábrica envasados que requieran refrigeración o congelación, incorporarlos solo después de confirmar requisitos y disponer de equipos, monitoreo y registros de temperatura, transporte con cadena de frío y procedimiento ante interrupciones eléctricas.
+- Separar alimentos envasados de sustancias químicas, combustibles, plaguicidas y mercancías que puedan contaminarlos. Mantener íntegros los envases originales.
 - No vender productos vencidos, alterados, sin identificación o cuya procedencia no pueda acreditarse.
 - Las bebidas alcohólicas se mantendrán fuera del catálogo inicial hasta confirmar por escrito su régimen de autorización, licencias y condiciones de comercialización.
 
