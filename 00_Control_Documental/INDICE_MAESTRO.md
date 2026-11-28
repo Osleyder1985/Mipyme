@@ -36,6 +36,7 @@
 
 ### Constitución
 - [Carpeta y lista de documentos constitutivos](../01_Constitucion_Legal/README.md)
+- [Propuesta de actividades y objeto social](../01_Constitucion_Legal/01_Propuesta_Actividades_y_Objeto_Social.md)
 
 ### Legislación
 - [Registro de normas](../02_Legislacion_Cubana/Registro_de_Normas.md)
@@ -50,6 +51,8 @@
 
 ### Operación comercial
 - [Matriz de cumplimiento de tienda y almacén](../07_Tienda_Almacen/Matriz_Cumplimiento_Comercial.md)
+- [Matriz de productos y restricciones](../07_Tienda_Almacen/Matriz_Productos_y_Restricciones.md)
+- [Requisitos de tienda, almacén y ventas digitales](../07_Tienda_Almacen/Requisitos_Tienda_Almacen_y_Ventas_Digitales.md)
 
 ### Plan empresarial
 - [Proyecto empresarial](../09_Plan_de_Negocios/Proyecto_Empresarial.md)
