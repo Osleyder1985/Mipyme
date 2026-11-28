@@ -25,3 +25,12 @@ Se ha indicado que el proyecto tendrá un socio único y que dispone de un local
 ## Propuesta de actividades comerciales
 
 - [Propuesta de actividades y objeto social](01_Propuesta_Actividades_y_Objeto_Social.md): comercio mayorista y minorista de mercancías variadas; borrador pendiente de validación.
+
+## Expediente de constitución en preparación
+
+- [Ficha base para solicitud](02_Ficha_Base_Solicitud.md) — datos conocidos y campos por completar; dirección exacta reservada por privacidad.
+- [Modelo de declaración sobre antecedentes penales](03_Modelo_Declaracion_Antecedentes_Penales.md) — plantilla en blanco para completar y firmar personalmente.
+- [Proyecto de estatutos sociales](04_Proyecto_Estatutos_Sociales_Borrador.md) — borrador incompleto para revisión notarial.
+- [Lista de control y pendientes](05_Lista_Pendientes_Constitucion.md) — seguimiento de datos, documentos y trámites.
+
+**Privacidad:** el repositorio es público. No incorporar aquí documentos de identidad, declaraciones firmadas, dirección particular exacta, títulos de propiedad ni documentos bancarios. Conservarlos en copia privada y presentarlos solo por canales oficiales.
