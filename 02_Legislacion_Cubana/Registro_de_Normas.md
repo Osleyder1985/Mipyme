@@ -12,8 +12,8 @@
 |---|---|---|---|
 | Decreto-Ley 88/2024, texto anotado y concordado | Gaceta Especial No. 12, 07-09-2026; GOC-2026-496-ES12 | Régimen de MIPYMES y empresas privadas con más de 100 trabajadores. Consultar esta versión concordada junto con las modificaciones posteriores que pudieran existir. | PENDIENTE DE ORIGINAL OFICIAL |
 | Decreto-Ley 133/2026 | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-475-O71 | Modifica los decretos-leyes 88, 89 y 90 de 2024. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales | Gaceta Ordinaria No. 71, 02-09-2026; identificador GOC pendiente de cotejo | Procedimiento de creación, fusión, escisión y extinción de MIPYMES, empresas privadas de más de 100 trabajadores y cooperativas no agropecuarias. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 98/2026 del Banco Central de Cuba | Gaceta Ordinaria No. 71, 02-09-2026 | Depósito a la vista del capital inicial para constitución de empresas; comprobar texto, plazos y alcance. | PENDIENTE DE ORIGINAL OFICIAL |
+| Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-478-O71 | Procedimiento de creación, fusión, escisión y extinción de MIPYMES, empresas privadas de más de 100 trabajadores y cooperativas no agropecuarias. | PENDIENTE DE ORIGINAL OFICIAL |
+| Resolución 98/2026 del Banco Central de Cuba | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-476-O71 | Depósito a la vista del capital inicial para constitución de empresas; comprobar texto, plazos y alcance. | PENDIENTE DE ORIGINAL OFICIAL |
 | Decreto 160/2026 | Gaceta Ordinaria No. 62, 28-07-2026 | Actividades no autorizadas o condicionadas para actores económicos; revisar anexos y clasificación de la actividad comercial concreta. | PENDIENTE DE ORIGINAL OFICIAL |
 | Decreto 167/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-467-O69 | Régimen del comercio interior mayorista y minorista; establece derechos, obligaciones, licencias, protección al consumidor y contravenciones. Deroga expresamente varias normas anteriores del MINCIN. | PENDIENTE DE ORIGINAL OFICIAL; enlace oficial consultado, acceso web bloqueado (403) |
 | Decreto 168/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-468-O69 | Organización y funcionamiento del Registro Central Comercial. | PENDIENTE DE ORIGINAL OFICIAL |
@@ -72,3 +72,33 @@ Fuente de localización secundaria: https://cuba.vlex.com/vid/diario-oficial-rep
 La transcripción consultada indica que el Decreto regula comercio mayorista y minorista, exige que el comercializador esté autorizado y vincula el tipo de comercio con el objeto social o actividad comercial. Entre otras obligaciones, contempla información registral, garantías y posventa, deberes de información, calidad, atención a quejas, documentación de licitud de mercancías, comprobantes de operaciones y facilidades de pago por canales electrónicos oficiales. El texto consultado también prevé sanciones por operar sin licencia, no emitir comprobantes, no atender reclamaciones o no ofrecer canales electrónicos oficiales.
 
 Esta síntesis es una guía de revisión y debe cotejarse con el PDF oficial antes de aplicarla como interpretación definitiva.
+
+
+## Fichas normativas incorporadas al repositorio
+
+Se han creado fichas de lectura y seguimiento en la carpeta `Normas/`. Son resúmenes documentales con metadatos y enlaces a fuentes de localización; **no son copias certificadas ni sustituyen el PDF oficial**.
+
+- [Decreto-Ley 88/2024, texto concordado 2026](Normas/Decreto-Ley_88-2024_texto_concordado_2026.md) — GOC-2026-496-ES12.
+- [Decreto-Ley 133/2026](Normas/Decreto-Ley_133-2026.md) — GOC-2026-475-O71.
+- [Resolución 2/2026, procedimiento de constitución](Normas/Resolucion_2-2026_Procedimiento_Constitucion.md) — GOC-2026-478-O71.
+- [Resolución 98/2026 del Banco Central](Normas/Resolucion_98-2026_BCC_Capital_Inicial.md) — GOC-2026-476-O71.
+- [Decreto 108/2024, Instituto Nacional de Actores Económicos No Estatales](Normas/Decreto_108-2024_Instituto_Actores_Economicos.md) — identificación y vigencia por verificar.
+- [Decreto 160/2026, actividades no autorizadas o condicionadas](Normas/Decreto_160-2026_Actividades_Condicionadas.md) — GOC-2026-412-O62.
+- [Decreto 167/2026, comercio interior](Normas/Decreto_167-2026_Comercio_Interior.md) — GOC-2026-467-O69.
+- [Decreto 168/2026, Registro Central Comercial](Normas/Decreto_168-2026_Registro_Central_Comercial.md) — GOC-2026-468-O69.
+- [Resoluciones MINCIN 15, 23, 24 y 25/2026](Normas/Resoluciones_MINCIN_15_23_24_25_2026.md) — GOC-2026-470-O69 a GOC-2026-473-O69.
+- [Decreto-Ley 91/2024, contravenciones](Normas/Decreto-Ley_91-2024_Contravenciones.md) — vigencia por verificar.
+
+## Precisión sobre las fuentes y el estado de descarga
+
+Se consultaron índices y textos reproducidos por vLex, Cibercuba y Directorio Cubano para localizar normas, fechas, identificadores y contenido. Son fuentes secundarias. El portal oficial de la Gaceta Oficial no fue accesible en esta sesión mediante la consulta web automatizada. Por ello, no se afirma que los PDF oficiales hayan sido descargados ni archivados.
+
+La Gaceta Oficial No. 71/2026 confirma en su sumario los códigos GOC-2026-475-O71 (Decreto-Ley 133), GOC-2026-476-O71 (Resolución 98) y GOC-2026-478-O71 (Resolución 2). La Gaceta Especial No. 12/2026 confirma el código GOC-2026-496-ES12 para el texto concordado del Decreto-Ley 88.
+
+## Próxima fase de investigación
+
+- [ ] Obtener desde la Gaceta Oficial los PDF oficiales y conservarlos sin alteración.
+- [ ] Revisar régimen tributario aplicable a MIPYMES y cambios posteriores de 2026.
+- [ ] Revisar legislación laboral, seguridad social, contabilidad y precios.
+- [ ] Revisar normas de importación, aduanas y comercio exterior aplicables a empresas privadas.
+- [ ] Comprobar derogaciones, modificaciones y disposiciones transitorias de cada norma.
