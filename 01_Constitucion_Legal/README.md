@@ -26,6 +26,10 @@ Se ha indicado que el proyecto tendrá un socio único y que dispone de un local
 
 - [Propuesta de actividades y objeto social](01_Propuesta_Actividades_y_Objeto_Social.md): comercio mayorista y minorista de mercancías variadas; borrador pendiente de validación.
 
+## Denominación propuesta
+
+- [Propuesta de denominación social e identidad comercial](06_Propuesta_Denominacion_Social_y_Marca.md) — OFERTIX como primera opción; OFERMAX y PREXIA como alternativas; todas pendientes de comprobación y aprobación.
+
 ## Expediente de constitución en preparación
 
 - [Ficha base para solicitud](02_Ficha_Base_Solicitud.md) — datos conocidos y campos por completar; dirección exacta reservada por privacidad.
