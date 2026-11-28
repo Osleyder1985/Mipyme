@@ -154,3 +154,45 @@ En conversaciones anteriores se mencionaron números concretos de artículos del
 
 ---
 **Criterio final:** OFERTIX puede proyectar un surtido amplio, pero no se afirmará que «puede vender todo tipo de productos». La empresa solo comercializará mercancías legalmente permitidas, dentro de las actividades aprobadas y después de cumplir las habilitaciones y requisitos específicos de cada producto.
+
+
+## 10. Hallazgos textuales localizados en las transcripciones de las Gacetas
+
+**Advertencia de fuente:** los pasajes que siguen se localizaron en páginas de terceros que reproducen el texto atribuido a las Gacetas Oficiales. No equivalen todavía a cotejo visual o línea por línea del PDF oficial archivado en el repositorio. Se incorporan para corregir la matriz y orientar el cotejo, no como certificación legal.
+
+### Decreto 160/2026 — GOC-2026-412-O62
+
+- **Artículo 3.1 y 3.2:** los actores económicos no estatales pueden ejercer actividades económicas lícitas, excepto las identificadas como no autorizadas o condicionadas en el Anexo Único; las no comprendidas se consideran permitidas, sin perjuicio de autorizaciones, licencias, certificaciones o límites establecidos por otras disposiciones.
+- **Artículo 4:** diferencia prohibición absoluta, actividad no autorizada a actores no estatales, actividad no autorizada a trabajadores por cuenta propia y actividad autorizable o condicionada.
+- **Artículo 5:** ordena interpretación literal, sin analogía ni extensión; la descripción del Anexo prevalece sobre el código CNAE, que se emplea como referencia estadística e interpretativa.
+- **Anexo Único, Sección F, numeral 25:** el comercio al por mayor de los productos autorizados en esa sección no está autorizado a trabajadores por cuenta propia; la venta de armas de fuego, neumáticas, sus accesorios y municiones es de prohibición absoluta; los demás productos restringidos de salud, sellos y monedas, medios no tripulados, medios de transporte, metales y minerales son autorizables o condicionados por sus normas especiales.
+- **Anexo Único, Sección F, numeral 26:** la venta al por mayor de tabaco torcido y en rama no está autorizada a actores económicos no estatales.
+
+**Consecuencia para OFERTIX:** el numeral 25 no constituye una prohibición general de comercio mayorista para una MIPYME privada. Tampoco constituye una autorización universal para vender cualquier artículo. Para repuestos, paneles, inversores y baterías, el texto consultado no los nombra expresamente en ese numeral; se debe verificar si el producto concreto encaja en alguna categoría restringida y revisar las normas sectoriales aplicables. No equiparar piezas de repuesto con vehículos completos.
+
+### Decreto 167/2026 — GOC-2026-467-O69
+
+- **Artículo 17:** define el comercio mayorista como venta de mercancía, de producción nacional o importada, con destino a personas naturales, jurídicas y otras entidades, para aprovisionamiento comercial, incorporación a procesos productivos, transformación o reventa.
+- **Artículo 22:** define el comercio minorista como venta de mercancías de producción nacional o importada destinada al consumidor final, para necesidades propias, sin reventa ni transformación destinada al mercado.
+- **Artículos 47–55:** regulan el comercio electrónico como modalidad de comercio de bienes y servicios mediante plataformas o tiendas virtuales y canales electrónicos de pago; abarcan promoción, negociación, contratación, facturación, pago, entrega y posventa, así como las obligaciones de información y los requisitos complementarios.
+- **Artículo 6:** exige que el comercio interior sea ejercido por comercializadores debidamente autorizados.
+- **Artículo 16:** establece obligaciones de inscripción/información registral, garantías y posventa, información al consumidor, gestión de calidad y atención de quejas.
+
+### Resolución MINCIN 15/2026 — GOC-2026-470-O69
+
+El texto localizado contiene como disposición resolutiva primera la derogación de las Resoluciones 56/2024 y 18/2025. No debe describirse esta Resolución 15/2026 como si por sí sola estableciera una lista de mercancías permitidas o un nuevo catálogo de licencias.
+
+### Resolución MINCIN 24/2026 — GOC-2026-472-O69
+
+La transcripción localizada indica:
+- Resuelvo CUARTO: requisitos técnicos generales para comercio mayorista y minorista, incluidos canales de pago electrónico, permisos y licencias, correspondencia con el objeto social para personas jurídicas, identificador visual, instrumentos de medición certificados cuando correspondan y condiciones para comprobar equipos y bienes antes de su comercialización.
+- Resuelvo SEXTO: para el comercio mayorista, el almacén propio o contratado debe estar previamente categorizado al menos con el primer nivel tecnológico.
+
+Estos pasajes también requieren cotejo final con el PDF oficial y sus anexos.
+
+## 11. Fuentes de localización consultadas (transcripciones secundarias)
+
+- Decreto 160/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-160-de-2026-de-consejo-de-ministros
+- Decreto 167/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-167-de-2026-de-consejo-de-ministros
+- Resolución MINCIN 15/2026: https://www.cibercuba.com/s/gacetaoficial/resolucion-15-de-2026-de-ministerio-del-comercio-interior
+- Resolución MINCIN 24/2026: https://www.cibercuba.com/s/gacetaoficial/resolucion-24-de-2026-de-ministerio-del-comercio-interior
