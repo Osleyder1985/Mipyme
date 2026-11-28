@@ -33,7 +33,8 @@
 - [ ] Elegir denominación principal.
 - [ ] Preparar alternativas.
 - [ ] Comprobar disponibilidad y aceptación de la denominación.
-- [ ] Confirmar actividad principal y actividades secundarias con nomenclatura/códigos oficiales.
+- [ ] En el selector de la Plataforma de Actores Económicos, confirmar y copiar literalmente la denominación/código disponible para comercio mayorista y venta minorista de mercancías; no inventar CNAE ni asumir que «mercancías variadas» es una etiqueta oficial.
+- [ ] Por separado, acordar con la Dirección de Comercio la clasificación del establecimiento físico conforme a la Resolución MINCIN 23/2026. Para un surtido amplio pueden examinarse las tipologías «mercado» o «tienda por departamentos», pero la autoridad debe determinar la que corresponda a la estructura y operación reales del local.
 - [ ] Confirmar domicilio social y municipio competente.
 - [ ] Declarar cantidad y dirección de establecimientos.
 - [ ] Declarar número de trabajadores.
@@ -102,3 +103,8 @@ El repositorio GitHub del proyecto es público. No subir:
 - Firmas, teléfonos personales, datos de cuentas o comprobantes de depósito.
 
 Guardar esos documentos en un medio privado y compartirlos únicamente con la plataforma y autoridades competentes.
+
+
+## I. Distinción que debe respetarse en la solicitud
+
+La actividad económica/objeto social de la MIPYME (comercio mayorista y comercio minorista de mercancías) no es lo mismo que la clasificación del establecimiento físico. La Resolución MINCIN 23/2026 contiene tipologías de establecimientos; su artículo 7 describe, entre otras, el «mercado» (amplia gama de productos alimenticios y no alimenticios) y la «tienda por departamentos» (amplia gama de bienes de consumo de varios complejos mercantiles). Son opciones para evaluar con la Dirección de Comercio, no códigos CNAE ni una clasificación automática de OFERTIX.
