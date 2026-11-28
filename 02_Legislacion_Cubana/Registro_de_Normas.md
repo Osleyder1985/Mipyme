@@ -1,7 +1,9 @@
 # Registro de normas identificadas
 
 **Estado del registro:** EN_REVISION  
-**Corte de investigación:** 28-11-2026  
+**Corte de investigación:** 28-11-2026
+
+**Inventario físico del repositorio revisado:** se localizaron siete PDF de Gacetas en la raíz: GOC-2024-O78, GOC-2026-ES12, GOC-2026-O62, GOC-2026-O69, GOC-2026-O71, GOC-2026-O83 y GOC-2026-O95. Están archivados, pero sus nombres y contenido deben cotejarse con el sumario y los identificadores GOC. Falta incorporar la Gaceta Ordinaria 78/2026 (18-09-2026), distinta de la Gaceta 78/2024.  
 **Fuente primaria que debe prevalecer:** Gaceta Oficial de la República de Cuba — https://www.gacetaoficial.gob.cu/
 
 > **Advertencia:** la identificación bibliográfica y las referencias de abajo sirven para orientar la descarga y revisión. Salvo que se indique expresamente, el PDF original oficial aún no está archivado ni se ha completado una comprobación integral de vigencia, modificaciones y normas complementarias. No usar este inventario como certificación jurídica.
@@ -10,20 +12,25 @@
 
 | Norma | Publicación identificada | Materia y relevancia | Estado documental |
 |---|---|---|---|
-| Decreto-Ley 88/2024, texto anotado y concordado | Gaceta Especial No. 12, 07-09-2026; GOC-2026-496-ES12 | Régimen de MIPYMES y empresas privadas con más de 100 trabajadores. Consultar esta versión concordada junto con las modificaciones posteriores que pudieran existir. | PENDIENTE DE ORIGINAL OFICIAL |
-| Decreto-Ley 133/2026 | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-475-O71 | Modifica los decretos-leyes 88, 89 y 90 de 2024. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-478-O71 | Procedimiento de creación, fusión, escisión y extinción de MIPYMES, empresas privadas de más de 100 trabajadores y cooperativas no agropecuarias. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 98/2026 del Banco Central de Cuba | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-476-O71 | Depósito a la vista del capital inicial para constitución de empresas; comprobar texto, plazos y alcance. | PENDIENTE DE ORIGINAL OFICIAL |
-| Decreto 160/2026 | Gaceta Ordinaria No. 62, 28-07-2026 | Actividades no autorizadas o condicionadas para actores económicos; revisar anexos y clasificación de la actividad comercial concreta. | PENDIENTE DE ORIGINAL OFICIAL |
-| Decreto 167/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-467-O69 | Régimen del comercio interior mayorista y minorista; establece derechos, obligaciones, licencias, protección al consumidor y contravenciones. Deroga expresamente varias normas anteriores del MINCIN. | PENDIENTE DE ORIGINAL OFICIAL; enlace oficial consultado, acceso web bloqueado (403) |
-| Decreto 168/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-468-O69 | Organización y funcionamiento del Registro Central Comercial. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 15/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-470-O69 | Regulaciones para el comercio mayorista. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 23/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-471-O69 | Clasificador de establecimientos comerciales. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 24/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-472-O69 | Requisitos técnicos para actividades comerciales. Verificar requisitos del establecimiento, medios de pago, almacén y licencias. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 25/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-473-O69 | Tarifas máximas de servicios del Registro Central Comercial. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 197/2026 del MFP | Gaceta Ordinaria No. 83, 05-10-2026 | Referencia identificada sobre impuesto aduanero para importaciones comerciales; requiere estudio del texto y alcance. | IDENTIFICACIÓN POR CONFIRMAR |
-| Resolución 208/2026 del MFP | Gaceta Ordinaria No. 95, 16-11-2026 | Referencia identificada sobre incentivos fiscales; no asumir elegibilidad ni beneficio sin revisar requisitos. | IDENTIFICACIÓN POR CONFIRMAR |
-| Decreto-Ley 91/2024 | Gaceta Ordinaria No. 78 de 2024 | Contravenciones relacionadas con el ejercicio de actividades no estatales; comprobar modificaciones posteriores. | VIGENCIA POR VERIFICAR |
+| Decreto-Ley 88/2024, texto anotado y concordado | Gaceta Especial No. 12, 07-09-2026; GOC-2026-496-ES12 | Régimen de MIPYMES y empresas privadas con más de 100 trabajadores. Consultar esta versión concordada junto con las modificaciones posteriores que pudieran existir. | PDF Gaceta Especial 12 archivado en raíz; cotejo de páginas y texto pendiente |
+| Decreto-Ley 133/2026 | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-475-O71 | Modifica los decretos-leyes 88, 89 y 90 de 2024. | PDF Gaceta 71 archivado en raíz; cotejo pendiente |
+| Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-478-O71 | Procedimiento de creación, fusión, escisión y extinción de MIPYMES, empresas privadas de más de 100 trabajadores y cooperativas no agropecuarias. | PDF Gaceta 71 archivado en raíz; cotejo pendiente |
+| Resolución 98/2026 del Banco Central de Cuba | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-476-O71 | Depósito a la vista del capital inicial para constitución de empresas; comprobar texto, plazos y alcance. | PDF Gaceta 71 archivado en raíz; cotejo pendiente |
+| Decreto 160/2026 | Gaceta Ordinaria No. 62, 28-07-2026; GOC-2026-412-O62 | Actividades no autorizadas o condicionadas para actores económicos; revisar anexos y clasificación de la actividad comercial concreta. | PDF Gaceta 62 archivado en raíz; cotejo pendiente |
+| Decreto 167/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-467-O69 | Régimen del comercio interior mayorista y minorista; establece derechos y obligaciones de comercializadores. | PDF Gaceta 69 archivado en raíz; cotejo pendiente |
+| Decreto 168/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-468-O69 | Organización y funcionamiento del Registro Central Comercial. | PDF Gaceta 69 archivado en raíz; cotejo pendiente |
+| Resolución 15/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-470-O69 | Regulaciones para el comercio mayorista. | PDF Gaceta 69 archivado en raíz; cotejo pendiente |
+| Resolución 23/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-471-O69 | Clasificador de establecimientos comerciales. | PDF Gaceta 69 archivado en raíz; cotejo pendiente |
+| Resolución 24/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-472-O69 | Requisitos técnicos para actividades comerciales. Verificar requisitos del establecimiento, medios de pago, almacén y licencias. | PDF Gaceta 69 archivado en raíz; cotejo pendiente |
+| Resolución 25/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-473-O69 | Tarifas máximas de servicios del Registro Central Comercial. | PDF Gaceta 69 archivado en raíz; cotejo pendiente |
+| Decreto-Ley 129/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-466-O69 | Deroga el Decreto-Ley 155/1994 sobre decomiso de mercancías por infracciones del Registro Central Comercial. | PDF Gaceta 69 archivado en raíz; ficha individual pendiente |
+| Resolución 197/2026 del MFP | Gaceta Ordinaria No. 83, 05-10-2026; GOC-2026-600-O83 | Arancel progresivo para importaciones comerciales de mercancías por personas naturales en condición de viajeros; no es el régimen de importación comercial de una MIPYME. | PDF Gaceta 83 archivado en raíz; estudiar solo para distinguir régimen personal |
+| Decreto-Ley 132/2026 | Gaceta Ordinaria No. 83, 05-10-2026; GOC-2026-599-O83 | Modifica el Decreto-Ley 22/2020 sobre aranceles de importaciones sin carácter comercial; revisar alcance para no confundirlo con importación empresarial. | PDF Gaceta 83 archivado en raíz; ficha y cotejo pendientes |
+| Resolución 340/2026 de la Aduana General de la República | Gaceta Ordinaria No. 83, 05-10-2026; GOC-2026-601-O83 | Reglas para importaciones no comerciales de personas naturales. | PDF Gaceta 83 archivado en raíz; no sustituye normas de importación empresarial |
+| Resolución 208/2026 del MFP | Gaceta Ordinaria No. 95, 16-11-2026; GOC-2026-653-O95 | Incentivos fiscales condicionados a inversiones/donaciones de carácter social y a actividades fundamentalmente sociales; no asumir que aplica al comercio variado. | PDF Gaceta 95 archivado en raíz; estudiar elegibilidad y condiciones |
+| Decreto-Ley 91/2024 | Gaceta Ordinaria No. 78 de 2024; GOC-2024-O78 | Contravenciones relacionadas con el ejercicio de actividades no estatales; comprobar modificaciones posteriores. | PDF Gaceta 2024-O78 archivado en raíz; vigencia por verificar |
+| Ley 189/2026 | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-540-O78 | Nuevo Código de Trabajo; regula relaciones laborales, empleadores, contratos, jornada, salario, seguridad y salud, conflictos y obligaciones. | **FALTA DESCARGAR PDF Gaceta 2026-O78** |
+| Decreto 179/2026 | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-541-O78 | Régimen de contravenciones y sanciones en materia de trabajo y seguridad social. | **FALTA DESCARGAR PDF Gaceta 2026-O78**
 
 ## Fuentes de localización consultadas
 
@@ -38,7 +45,8 @@ Las siguientes fuentes son índices, repositorios o transcripciones de terceros.
 
 ## Tareas jurídicas pendientes
 
-- [ ] Descargar y archivar los PDF originales de las Gacetas 62, 69, 71, 83 y 95 de 2026 y la Especial 12 de 2026.
+- [x] Localizar y archivar en la raíz del repositorio los PDF de las Gacetas 2024-O78, 2026-ES12, 2026-O62, 2026-O69, 2026-O71, 2026-O83 y 2026-O95; cotejar que sean las ediciones correctas.
+- [ ] Descargar y archivar la Gaceta Ordinaria 78/2026 (18-09-2026), que contiene la Ley 189/2026, nuevo Código de Trabajo, y el Decreto 179/2026.
 - [ ] Comprobar cada identificador GOC, páginas, fecha de publicación y entrada en vigor.
 - [ ] Leer anexos del Decreto 160/2026 y determinar si el comercio de las mercancías previstas está permitido o condicionado.
 - [ ] Confirmar el procedimiento municipal y el régimen transitorio de aprobación de MIPYMES.
