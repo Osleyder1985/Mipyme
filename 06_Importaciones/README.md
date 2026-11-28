@@ -13,3 +13,8 @@ La importación directa no se considera autorizada por el solo hecho de estar pr
 - Procedimientos bancarios, pagos y moneda aplicable.
 
 No efectuar pedidos ni pagos internacionales hasta completar la revisión legal y operativa.
+
+
+## Documento de trabajo
+
+- [Hoja de ruta para una futura importación comercial](Hoja_de_Ruta_Importacion_Comercial.md) — BORRADOR. Define fases, requisitos, controles por producto y puertas de decisión; no constituye autorización para importar.
