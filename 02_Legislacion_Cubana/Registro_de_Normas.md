@@ -83,7 +83,7 @@ El índice de la edición identifica los siguientes actos y códigos GOC:
 - Resolución 24/2026 del MINCIN — GOC-2026-472-O69.
 - Resolución 25/2026 del MINCIN — GOC-2026-473-O69.
 
-Fuente de localización secundaria: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1132968331 y https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/69/. La página de la norma enlaza a la ficha oficial de Gaceta, pero la consulta automatizada de esa página devolvió HTTP 403; por tanto, el PDF oficial no se considera descargado ni archivado. Ver también https://www.cibercuba.com/s/gacetaoficial/decreto-167-de-2026-de-consejo-de-ministros.
+Fuente de localización secundaria: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1132968331 y https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/69/. El archivo de la edición Gaceta 69/2026 sí está en la raíz del repositorio (`goc-2026-o69_0.pdf`); queda pendiente cotejar su contenido y páginas con el sumario oficial. Ver también https://www.cibercuba.com/s/gacetaoficial/decreto-167-de-2026-de-consejo-de-ministros.
 
 ## Consecuencia práctica preliminar del Decreto 167/2026
 
@@ -106,14 +106,18 @@ Se han creado fichas de lectura y seguimiento en la carpeta `Normas/`. Son resú
 - [Decreto 168/2026, Registro Central Comercial](Normas/Decreto_168-2026_Registro_Central_Comercial.md) — GOC-2026-468-O69.
 - [Resoluciones MINCIN 15, 23, 24 y 25/2026](Normas/Resoluciones_MINCIN_15_23_24_25_2026.md) — GOC-2026-470-O69 a GOC-2026-473-O69.
 - [Decreto-Ley 91/2024, contravenciones](Normas/Decreto-Ley_91-2024_Contravenciones.md) — vigencia por verificar.
+- [Ley 189/2026 y normas laborales complementarias](Normas/Ley_189-2026_y_normas_laborales_complementarias.md) — GOC-2026-540-O78, GOC-2026-541-O78, GOC-2026-550-O78, GOC-2026-551-O78 y GOC-2026-553-O78.
+- [Resolución 126/2026 del MINCEX](Normas/Resolucion_126-2026_MINCEX_Comercio_Exterior.md) — GOC-2026-487-O73; Gaceta 73/2026 pendiente de archivar.
 
 ## Precisión sobre las fuentes y el estado de descarga
 
-Se consultaron índices y textos reproducidos por vLex, Cibercuba y Directorio Cubano para localizar normas, fechas, identificadores y contenido. Son fuentes secundarias. El portal oficial de la Gaceta Oficial no fue accesible en esta sesión mediante la consulta web automatizada. Por ello, no se afirma que los PDF oficiales hayan sido descargados ni archivados.
+Se consultaron índices y textos reproducidos por vLex, Cibercuba y Directorio Cubano para localizar normas, fechas, identificadores y contenido. Son fuentes secundarias. El portal oficial de la Gaceta Oficial no fue accesible en esta sesión mediante la consulta web automatizada. El árbol de GitHub confirma que ocho archivos PDF de Gacetas están archivados, incluida la edición 78/2026; la presencia del archivo no equivale a haber cotejado íntegramente su contenido, autenticidad, páginas, entrada en vigor y vigencia.
 
 La Gaceta Oficial No. 71/2026 confirma en su sumario los códigos GOC-2026-475-O71 (Decreto-Ley 133), GOC-2026-476-O71 (Resolución 98) y GOC-2026-478-O71 (Resolución 2). La Gaceta Especial No. 12/2026 confirma el código GOC-2026-496-ES12 para el texto concordado del Decreto-Ley 88.
 
 ## Próxima fase de investigación
+
+- [ ] Incorporar Gaceta Ordinaria 73/2026 (`goc-2026-o73.pdf` o nombre equivalente verificado), que contiene la Resolución 126/2026 del MINCEX sobre facultades y nomenclaturas de comercio exterior.
 
 - [ ] Obtener desde la Gaceta Oficial los PDF oficiales y conservarlos sin alteración.
 - [ ] Revisar régimen tributario aplicable a MIPYMES y cambios posteriores de 2026.
