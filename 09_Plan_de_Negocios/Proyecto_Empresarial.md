@@ -22,7 +22,7 @@ Se proyecta constituir una MIPYME privada dedicada al comercio variado, con oper
 La empresa pretende comercializar una selección variada de mercancías, atendiendo tanto a consumidores finales como a clientes comerciales. El surtido definitivo debe seleccionarse después de revisar el listado de actividades no autorizadas o condicionadas, permisos sectoriales, disponibilidad de proveedores y márgenes.
 
 La operación combinará:
-- Venta minorista desde el establecimiento, incluyendo alimentos y bebidas no alcohólicas cuando se obtengan las habilitaciones sanitarias y comerciales correspondientes.
+- Venta minorista desde el establecimiento, incluyendo únicamente alimentos y bebidas no alcohólicas envasados o empaquetados de origen, cerrados y listos para la venta, cuando se obtengan las habilitaciones sanitarias y comerciales correspondientes. No se realizarán elaboración, preparación, procesamiento, fraccionamiento ni reenvasado.
 - Venta de productos no alimenticios de distintas familias, previa comprobación de restricciones.
 - Venta mayorista, condicionada al cumplimiento de los requisitos de comercio y almacén.
 - Promoción, recepción de pedidos y venta por canales digitales, con medios de pago y documentación comercial conformes.
@@ -30,6 +30,8 @@ La operación combinará:
 ## 3A. Actividades comerciales propuestas
 
 Se propone estructurar el objeto social en torno a comercio interior mayorista y minorista de mercancías variadas. La venta digital funcionará como canal asociado, sujeta a los requisitos aplicables. La redacción de trabajo y sus límites están en [Propuesta de actividades y objeto social](../01_Constitucion_Legal/01_Propuesta_Actividades_y_Objeto_Social.md). Las familias de productos y controles previos a la compra se desarrollan en [Matriz de productos y restricciones](../07_Tienda_Almacen/Matriz_Productos_y_Restricciones.md). Esta propuesta no sustituye la aprobación administrativa ni las licencias comerciales.
+
+El surtido alimentario inicial excluirá alimentos frescos a granel o sin envase. Se conservarán los envases y etiquetas originales. Los productos que requieran refrigeración o congelación solo se incorporarán tras verificar por separado los requisitos sanitarios y la disponibilidad de cadena de frío.
 
 ## 4. Abastecimiento
 
