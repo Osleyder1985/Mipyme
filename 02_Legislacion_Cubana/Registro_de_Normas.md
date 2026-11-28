@@ -15,12 +15,12 @@
 | Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales | Gaceta Ordinaria No. 71, 02-09-2026; identificador GOC pendiente de cotejo | Procedimiento de creación, fusión, escisión y extinción de MIPYMES, empresas privadas de más de 100 trabajadores y cooperativas no agropecuarias. | PENDIENTE DE ORIGINAL OFICIAL |
 | Resolución 98/2026 del Banco Central de Cuba | Gaceta Ordinaria No. 71, 02-09-2026 | Depósito a la vista del capital inicial para constitución de empresas; comprobar texto, plazos y alcance. | PENDIENTE DE ORIGINAL OFICIAL |
 | Decreto 160/2026 | Gaceta Ordinaria No. 62, 28-07-2026 | Actividades no autorizadas o condicionadas para actores económicos; revisar anexos y clasificación de la actividad comercial concreta. | PENDIENTE DE ORIGINAL OFICIAL |
-| Decreto 167/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-467-O69 | Régimen del comercio interior. Relevante para operaciones mayoristas y minoristas. | PENDIENTE DE ORIGINAL OFICIAL |
-| Decreto 168/2026 | Gaceta Ordinaria No. 69, 28-08-2026 | Registro Central Comercial. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 15/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026 | Regulaciones para el comercio mayorista. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 23/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026 | Clasificador de establecimientos comerciales. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 24/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026 | Requisitos técnicos para actividades comerciales. Verificar requisitos del establecimiento, medios de pago, almacén y licencias. | PENDIENTE DE ORIGINAL OFICIAL |
-| Resolución 25/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026 | Tarifas máximas de servicios del Registro Central Comercial. | PENDIENTE DE ORIGINAL OFICIAL |
+| Decreto 167/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-467-O69 | Régimen del comercio interior mayorista y minorista; establece derechos, obligaciones, licencias, protección al consumidor y contravenciones. Deroga expresamente varias normas anteriores del MINCIN. | PENDIENTE DE ORIGINAL OFICIAL; enlace oficial consultado, acceso web bloqueado (403) |
+| Decreto 168/2026 | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-468-O69 | Organización y funcionamiento del Registro Central Comercial. | PENDIENTE DE ORIGINAL OFICIAL |
+| Resolución 15/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-470-O69 | Regulaciones para el comercio mayorista. | PENDIENTE DE ORIGINAL OFICIAL |
+| Resolución 23/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-471-O69 | Clasificador de establecimientos comerciales. | PENDIENTE DE ORIGINAL OFICIAL |
+| Resolución 24/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-472-O69 | Requisitos técnicos para actividades comerciales. Verificar requisitos del establecimiento, medios de pago, almacén y licencias. | PENDIENTE DE ORIGINAL OFICIAL |
+| Resolución 25/2026 del MINCIN | Gaceta Ordinaria No. 69, 28-08-2026; GOC-2026-473-O69 | Tarifas máximas de servicios del Registro Central Comercial. | PENDIENTE DE ORIGINAL OFICIAL |
 | Resolución 197/2026 del MFP | Gaceta Ordinaria No. 83, 05-10-2026 | Referencia identificada sobre impuesto aduanero para importaciones comerciales; requiere estudio del texto y alcance. | IDENTIFICACIÓN POR CONFIRMAR |
 | Resolución 208/2026 del MFP | Gaceta Ordinaria No. 95, 16-11-2026 | Referencia identificada sobre incentivos fiscales; no asumir elegibilidad ni beneficio sin revisar requisitos. | IDENTIFICACIÓN POR CONFIRMAR |
 | Decreto-Ley 91/2024 | Gaceta Ordinaria No. 78 de 2024 | Contravenciones relacionadas con el ejercicio de actividades no estatales; comprobar modificaciones posteriores. | VIGENCIA POR VERIFICAR |
@@ -50,3 +50,25 @@ Las siguientes fuentes son índices, repositorios o transcripciones de terceros.
 ## Criterio de vigencia
 
 Una norma solo se marcará **VIGENCIA VERIFICADA** después de revisar el original oficial, sus disposiciones de entrada en vigor, modificaciones, derogaciones y normas posteriores aplicables. La ausencia de una derogación encontrada en una búsqueda no demuestra por sí sola que la norma siga vigente.
+
+
+## Hallazgo normativo adicional: Gaceta Ordinaria No. 69/2026
+
+El índice de la edición identifica los siguientes actos y códigos GOC:
+
+- Decreto-Ley 129/2026 — GOC-2026-466-O69: deroga el Decreto-Ley 155/1994 relativo al decomiso de mercancías por infracciones del Registro Central Comercial.
+- Decreto 167/2026 — GOC-2026-467-O69: Del Comercio Interior.
+- Decreto 168/2026 — GOC-2026-468-O69: Del Registro Central Comercial.
+- Resolución 195/2026 del MFP — GOC-2026-469-O69.
+- Resolución 15/2026 del MINCIN — GOC-2026-470-O69.
+- Resolución 23/2026 del MINCIN — GOC-2026-471-O69.
+- Resolución 24/2026 del MINCIN — GOC-2026-472-O69.
+- Resolución 25/2026 del MINCIN — GOC-2026-473-O69.
+
+Fuente de localización secundaria: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1132968331 y https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/69/. La página de la norma enlaza a la ficha oficial de Gaceta, pero la consulta automatizada de esa página devolvió HTTP 403; por tanto, el PDF oficial no se considera descargado ni archivado. Ver también https://www.cibercuba.com/s/gacetaoficial/decreto-167-de-2026-de-consejo-de-ministros.
+
+## Consecuencia práctica preliminar del Decreto 167/2026
+
+La transcripción consultada indica que el Decreto regula comercio mayorista y minorista, exige que el comercializador esté autorizado y vincula el tipo de comercio con el objeto social o actividad comercial. Entre otras obligaciones, contempla información registral, garantías y posventa, deberes de información, calidad, atención a quejas, documentación de licitud de mercancías, comprobantes de operaciones y facilidades de pago por canales electrónicos oficiales. El texto consultado también prevé sanciones por operar sin licencia, no emitir comprobantes, no atender reclamaciones o no ofrecer canales electrónicos oficiales.
+
+Esta síntesis es una guía de revisión y debe cotejarse con el PDF oficial antes de aplicarla como interpretación definitiva.
