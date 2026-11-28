@@ -48,3 +48,12 @@ La edición 69/2026 identifica que el Decreto 167/2026 deroga, entre otras, el D
 - [ ] Confirmar ante la Dirección Municipal/Provincial de Comercio de Camagüey el procedimiento práctico aplicable al establecimiento concreto.
 - [ ] Completar la matriz de mercancías una vez definido el surtido.
 - [ ] No iniciar operaciones hasta contar con las autorizaciones exigibles.
+
+
+## Documentos operativos complementarios
+
+- [Matriz inicial de familias de productos y restricciones](Matriz_Productos_y_Restricciones.md).
+- [Requisitos de tienda, almacén y ventas digitales](Requisitos_Tienda_Almacen_y_Ventas_Digitales.md).
+- [Propuesta de actividades y objeto social](../01_Constitucion_Legal/01_Propuesta_Actividades_y_Objeto_Social.md).
+
+La propuesta contempla comercio mayorista y minorista, pero no autoriza por sí misma la venta de productos. Revisar cada SKU y obtener las licencias, registros y certificaciones aplicables.
