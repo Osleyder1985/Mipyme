@@ -15,7 +15,7 @@ La comercialización digital se plantea como canal de venta y atención asociado
 
 ## 2. Redacción de trabajo del objeto social
 
-> La sociedad tendrá por objeto desarrollar actividades de comercio interior mediante la compra y comercialización de mercancías autorizadas, al por mayor y al por menor, incluyendo artículos variados de uso y consumo, tales como productos para el hogar, ferretería, herramientas, accesorios electrónicos e informáticos, vestuario, calzado, artículos de papelería, juguetes, artículos deportivos, accesorios para vehículos, productos de higiene y belleza y otros bienes cuya comercialización resulte lícita y esté permitida por la legislación vigente.
+> La sociedad tendrá por objeto desarrollar actividades de comercio interior mediante la compra y comercialización de mercancías autorizadas, al por mayor y al por menor, incluyendo artículos variados de uso y consumo, tales como productos para el hogar, ferretería, herramientas, accesorios electrónicos e informáticos, vestuario, calzado, artículos de papelería, juguetes, artículos deportivos, accesorios para vehículos, alimentos y bebidas no alcohólicas, productos de higiene y belleza y otros bienes cuya comercialización resulte lícita y esté permitida por la legislación vigente.
 >
 > Las operaciones podrán realizarse desde establecimientos comerciales, almacenes propios o contratados y mediante canales digitales, de conformidad con el objeto social aprobado, las licencias, inscripciones, autorizaciones, certificaciones y requisitos técnicos aplicables a cada actividad, establecimiento y mercancía.
 >
@@ -35,7 +35,7 @@ La comercialización digital se plantea como canal de venta y atención asociado
 
 La expresión «mercancías variadas» no habilita a comercializar cualquier producto. Se excluyen las mercancías cuya venta esté prohibida y se separan las sujetas a autorización, licencia, certificación o régimen especial. En particular, no se incorporan como actividad ordinaria las armas de fuego, neumáticas, accesorios y municiones; tampoco productos reservados al Estado o actividades expresamente no autorizadas.
 
-La evaluación debe hacerse por producto y por operación, no solo por familia comercial. Una mercancía de uso común puede estar sometida a reglas sanitarias, técnicas, de etiquetado, metrología, seguridad, transporte o almacenamiento.
+La evaluación debe hacerse por producto y por operación, no solo por familia comercial. Los alimentos y bebidas requerirán además la comprobación de los requisitos sanitarios, de almacenamiento, transporte, etiquetado y trazabilidad. Las bebidas alcohólicas quedan fuera del catálogo inicial hasta confirmar expresamente su régimen de autorización y comercialización. Una mercancía de uso común puede estar sometida a reglas sanitarias, técnicas, de etiquetado, metrología, seguridad, transporte o almacenamiento.
 
 ## 5. Base normativa que debe cotejarse
 
@@ -63,3 +63,8 @@ Los PDF de las Gacetas están archivados en [Legislación cubana](../02_Legislac
 ## 7. Historial
 
 - 2026-11-28: primera propuesta preparada a partir de la documentación disponible en el repositorio y de la revisión normativa preliminar. Pendiente de validación oficial.
+
+
+## 8. Inclusión de alimentos y bebidas
+
+El proyecto contempla incluir alimentos y bebidas no alcohólicas dentro del surtido, de forma condicionada al cumplimiento de los requisitos sanitarios y comerciales aplicables. No se presume que la licencia comercial general habilite por sí sola la venta de productos alimenticios. Las bebidas alcohólicas no se incorporarán al surtido inicial hasta obtener confirmación de las autorizaciones y condiciones específicas que correspondan. Véase la [matriz de productos y restricciones](../07_Tienda_Almacen/Matriz_Productos_y_Restricciones.md).
