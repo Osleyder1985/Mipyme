@@ -3,7 +3,7 @@
 **Estado del registro:** EN_REVISION  
 **Corte de investigación:** 28-11-2026
 
-**Inventario físico del repositorio revisado:** se localizaron siete PDF de Gacetas en la raíz: GOC-2024-O78, GOC-2026-ES12, GOC-2026-O62, GOC-2026-O69, GOC-2026-O71, GOC-2026-O83 y GOC-2026-O95. Están archivados, pero sus nombres y contenido deben cotejarse con el sumario y los identificadores GOC. Falta incorporar la Gaceta Ordinaria 78/2026 (18-09-2026), distinta de la Gaceta 78/2024.  
+**Inventario físico del repositorio revisado:** se localizaron ocho PDF de Gacetas en la raíz: GOC-2024-O78, GOC-2026-ES12, GOC-2026-O62, GOC-2026-O69, GOC-2026-O71, GOC-2026-O78, GOC-2026-O83 y GOC-2026-O95. La Gaceta 78/2026 está archivada como `goc-2026-o78.pdf` (2.079.801 bytes). La Gaceta Ordinaria 73/2026 no aparece en el árbol y debe incorporarse para estudiar la Resolución 126/2026 del MINCEX.  
 **Fuente primaria que debe prevalecer:** Gaceta Oficial de la República de Cuba — https://www.gacetaoficial.gob.cu/
 
 > **Advertencia:** la identificación bibliográfica y las referencias de abajo sirven para orientar la descarga y revisión. Salvo que se indique expresamente, el PDF original oficial aún no está archivado ni se ha completado una comprobación integral de vigencia, modificaciones y normas complementarias. No usar este inventario como certificación jurídica.
@@ -29,10 +29,18 @@
 | Resolución 340/2026 de la Aduana General de la República | Gaceta Ordinaria No. 83, 05-10-2026; GOC-2026-601-O83 | Reglas para importaciones no comerciales de personas naturales. | PDF Gaceta 83 archivado en raíz; no sustituye normas de importación empresarial |
 | Resolución 208/2026 del MFP | Gaceta Ordinaria No. 95, 16-11-2026; GOC-2026-653-O95 | Incentivos fiscales condicionados a inversiones/donaciones de carácter social y a actividades fundamentalmente sociales; no asumir que aplica al comercio variado. | PDF Gaceta 95 archivado en raíz; estudiar elegibilidad y condiciones |
 | Decreto-Ley 91/2024 | Gaceta Ordinaria No. 78 de 2024; GOC-2024-O78 | Contravenciones relacionadas con el ejercicio de actividades no estatales; comprobar modificaciones posteriores. | PDF Gaceta 2024-O78 archivado en raíz; vigencia por verificar |
-| Ley 189/2026 | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-540-O78 | Nuevo Código de Trabajo; regula relaciones laborales, empleadores, contratos, jornada, salario, seguridad y salud, conflictos y obligaciones. | **FALTA DESCARGAR PDF Gaceta 2026-O78** |
-| Decreto 179/2026 | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-541-O78 | Régimen de contravenciones y sanciones en materia de trabajo y seguridad social. | **FALTA DESCARGAR PDF Gaceta 2026-O78**
+| Ley 189/2026 | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-540-O78 | Nuevo Código de Trabajo; regula relaciones laborales individuales y colectivas, derechos y deberes de trabajadores y empleadores. | PDF Gaceta 78/2026 archivado; lectura integral y transitorios pendientes |
+| Decreto 179/2026 | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-541-O78 | Régimen de contravenciones y sanciones en materia de trabajo y seguridad social. | PDF Gaceta 78/2026 archivado; ficha y cotejo pendientes |
+| Resolución 57/2026 del MTSS | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-551-O78 | Reglamento sobre gestión de seguridad y salud en el trabajo. | PDF Gaceta 78/2026 archivado; determinar obligaciones aplicables al establecimiento y almacén |
+| Resolución 59/2026 del MTSS | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-553-O78 | Modelos e informaciones que complementan el Código de Trabajo. | PDF Gaceta 78/2026 archivado; identificar formularios y registros aplicables |
+| Resolución 116/2026 del MINSAP | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-550-O78 | Actividades que requieren exámenes médicos de salud ocupacional para los trabajadores. | PDF Gaceta 78/2026 archivado; revisar si los puestos y actividades de la Mipyme están incluidos |
+| Resolución 126/2026 del MINCEX | Gaceta Ordinaria No. 73, 03-09-2026; GOC-2026-487-O73 | Procedimiento para facultades de comercio exterior, nomenclaturas de importación/exportación y permisos eventuales. Aplica a personas jurídicas facultadas; exige procedimiento de trabajo, personal calificado y acreditación de personalidad jurídica/NIT mediante VUCE. Deroga Resolución 38/2023. | **FALTA DESCARGAR Gaceta 73/2026**
 
 ## Fuentes de localización consultadas
+
+- Gaceta Ordinaria 73/2026 y Resolución 126/2026 del MINCEX: https://www.cibercuba.com/s/gacetaoficial/resolucion-126-de-2026-de-ministerio-del-comercio-exterior-y-la-inversion-extranjera y https://www.directoriocubano.com/servicios/gaceta-oficial/norma/goc-2026-487-o73/
+- Gaceta Ordinaria 78/2026, sumario y Ley 189/2026: https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134305820
+- Índice de la Gaceta 78/2026 y normas relacionadas: https://www.directoriocubano.com/servicios/gaceta-oficial/2026/ordinaria/78/
 
 Las siguientes fuentes son índices, repositorios o transcripciones de terceros. Ayudan a localizar las normas, pero no sustituyen la Gaceta Oficial:
 
@@ -46,13 +54,15 @@ Las siguientes fuentes son índices, repositorios o transcripciones de terceros.
 ## Tareas jurídicas pendientes
 
 - [x] Localizar y archivar en la raíz del repositorio los PDF de las Gacetas 2024-O78, 2026-ES12, 2026-O62, 2026-O69, 2026-O71, 2026-O83 y 2026-O95; cotejar que sean las ediciones correctas.
-- [ ] Descargar y archivar la Gaceta Ordinaria 78/2026 (18-09-2026), que contiene la Ley 189/2026, nuevo Código de Trabajo, y el Decreto 179/2026.
+- [x] Descargar y archivar la Gaceta Ordinaria 78/2026 (18-09-2026), archivo `goc-2026-o78.pdf`; incluye Ley 189/2026, Decreto 179/2026 y normas complementarias laborales.
+- [ ] Descargar y archivar la Gaceta Ordinaria 73/2026 (03-09-2026), que contiene la Resolución 126/2026 del MINCEX sobre facultades de comercio exterior y nomenclaturas de mercancías.
 - [ ] Comprobar cada identificador GOC, páginas, fecha de publicación y entrada en vigor.
 - [ ] Leer anexos del Decreto 160/2026 y determinar si el comercio de las mercancías previstas está permitido o condicionado.
 - [ ] Confirmar el procedimiento municipal y el régimen transitorio de aprobación de MIPYMES.
 - [ ] Verificar si el objeto social propuesto permite comercio mayorista, minorista, venta digital y, en su caso, importación.
 - [ ] Identificar y comprobar las normas fiscales y contables vigentes, incluidas modificaciones posteriores.
-- [ ] Investigar legislación laboral, seguridad social, contratación, protección al consumidor, metrología, higiene, incendios, comercio exterior y aduanas.
+- [ ] Leer Ley 189/2026, Decreto 179/2026 y resoluciones 57, 59 y 116/2026 de la Gaceta 78/2026, y determinar obligaciones para la Mipyme.
+- [ ] Investigar legislación laboral complementaria, seguridad social, contratación, protección al consumidor, metrología, higiene, incendios, comercio exterior y aduanas.
 - [ ] Registrar derogaciones expresas y tácitas y normas complementarias.
 
 ## Criterio de vigencia
