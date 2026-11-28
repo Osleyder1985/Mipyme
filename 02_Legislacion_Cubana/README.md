@@ -30,4 +30,4 @@ Fuente primaria: https://www.gacetaoficial.gob.cu/
 
 ## Fichas de normas
 
-Las fichas de lectura están en [Normas/](Normas/) y el inventario general en [Registro_de_Normas.md](Registro_de_Normas.md). Estas fichas resumen información y enlazan fuentes de localización; no sustituyen los originales oficiales de la Gaceta.
+Las fichas de lectura están en [Normas/](Normas/) y el inventario general en [Registro_de_Normas.md](Registro_de_Normas.md). Se incorporaron fichas para [Ley 189/2026 y normas laborales complementarias](Normas/Ley_189-2026_y_normas_laborales_complementarias.md) y [Resolución 126/2026 del MINCEX](Normas/Resolucion_126-2026_MINCEX_Comercio_Exterior.md). Estas fichas resumen información y enlazan fuentes de localización; no sustituyen los originales oficiales de la Gaceta.
