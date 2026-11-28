@@ -37,7 +37,22 @@ Preparar y verificar:
 
 No asumir que el local propio previsto para tienda cumple automáticamente la categoría técnica de almacén mayorista. Puede requerirse un almacén separado o contratado.
 
-## 3. Ventas por canales digitales
+## 3. Manejo de alimentos envasados y empaquetados
+
+El alcance inicial se limita a alimentos y bebidas no alcohólicas envasados o empaquetados de origen, cerrados y listos para su venta. No se realizarán elaboración, cocción, preparación, transformación, corte, mezcla, fraccionamiento, reenvasado ni venta de alimentos frescos a granel o sin envase. Se conservarán los envases y etiquetas originales.
+
+Preparar y verificar con la autoridad sanitaria competente:
+
+- Habilitación sanitaria que corresponda al establecimiento y al almacén para almacenar y comercializar alimentos envasados.
+- Proveedores habilitados y documentos de procedencia y trazabilidad.
+- Integridad del envase, lote, fechas, etiquetado y condiciones de conservación.
+- Limpieza, higiene, control de plagas, ventilación y separación de alimentos respecto de químicos y otras mercancías incompatibles.
+- Procedimiento para retirar productos vencidos, dañados, alterados o sujetos a alerta.
+- Si se incorporan en el futuro productos envasados que requieran frío, confirmar previamente las exigencias y garantizar cadena de frío, equipos y registros de temperatura.
+
+La limitación a productos envasados no elimina la obligación de obtener las habilitaciones sanitarias y comerciales aplicables.
+
+## 4. Ventas por canales digitales
 
 El canal digital debe operar en correspondencia con las actividades comerciales aprobadas y cumplir, entre otros, los siguientes controles:
 
@@ -51,7 +66,7 @@ El canal digital debe operar en correspondencia con las actividades comerciales 
 - Protección de los datos personales y de pago, con acceso restringido.
 - Evidencia documental de la procedencia de las mercancías.
 
-## 4. Registro Central Comercial y licencia
+## 5. Registro Central Comercial y licencia
 
 Antes de abrir al público o realizar operaciones comerciales, confirmar con la oficina registral territorial:
 
@@ -62,7 +77,7 @@ Antes de abrir al público o realizar operaciones comerciales, confirmar con la 
 - Documentos del local y almacén.
 - Tasas, inspecciones, vigencia, modificaciones y renovaciones.
 
-## 5. Lista de verificación
+## 6. Lista de verificación
 
 - [ ] Documento legal del inmueble.
 - [ ] Compatibilidad de uso y condiciones técnicas.
@@ -79,7 +94,7 @@ Antes de abrir al público o realizar operaciones comerciales, confirmar con la 
 - [ ] Catálogo digital y términos de venta.
 - [ ] Comprobantes, registros y protección de datos.
 
-## 6. Norma principal de referencia
+## 7. Norma principal de referencia
 
 Resolución 24/2026 del Ministerio del Comercio Interior, GOC-2026-472-O69, junto con los decretos 167/2026 y 168/2026 y las resoluciones 15/2026, 23/2026 y 25/2026 del MINCIN.
 
