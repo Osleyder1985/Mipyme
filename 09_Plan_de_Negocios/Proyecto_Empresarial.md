@@ -22,7 +22,8 @@ Se proyecta constituir una MIPYME privada dedicada al comercio variado, con oper
 La empresa pretende comercializar una selección variada de mercancías, atendiendo tanto a consumidores finales como a clientes comerciales. El surtido definitivo debe seleccionarse después de revisar el listado de actividades no autorizadas o condicionadas, permisos sectoriales, disponibilidad de proveedores y márgenes.
 
 La operación combinará:
-- Venta minorista desde el establecimiento.
+- Venta minorista desde el establecimiento, incluyendo alimentos y bebidas no alcohólicas cuando se obtengan las habilitaciones sanitarias y comerciales correspondientes.
+- Venta de productos no alimenticios de distintas familias, previa comprobación de restricciones.
 - Venta mayorista, condicionada al cumplimiento de los requisitos de comercio y almacén.
 - Promoción, recepción de pedidos y venta por canales digitales, con medios de pago y documentación comercial conformes.
 
