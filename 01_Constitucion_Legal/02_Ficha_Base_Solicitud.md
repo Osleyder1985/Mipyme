@@ -12,7 +12,7 @@
 |---|---|---|
 | Tipo de actor | MIPYME privada | Propuesto |
 | Estructura de socios | Un socio único | Confirmado por información previa |
-| Denominación | No informada; VANTEX GLOBAL fue una idea anterior no confirmada | Pendiente |
+| Denominación | OFERTIX (primera opción); OFERMAX y PREXIA (alternativas) | Propuestas del promotor; pendientes de búsqueda y aprobación oficial |
 | Domicilio social | Dirección exacta facilitada por el promotor en Camagüey; reservada por privacidad | Confirmado, falta validar municipio/dirección formal |
 | Trabajadores iniciales | Entre 1 y 3 | Estimación; precisar si incluye al socio |
 | Capital social | 50 000,00 CUP | Propuesto por el promotor |
