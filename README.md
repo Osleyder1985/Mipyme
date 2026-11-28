@@ -1,43 +1,49 @@
-# Proyecto de MIPYME privada — Camagüey, Cuba
+# Expediente empresarial — MIPYME privada en Camagüey
 
-Repositorio central de planificación, constitución, cumplimiento legal y operación de una micro, pequeña o mediana empresa privada en el municipio y provincia de Camagüey, República de Cuba.
+Repositorio central de planificación, constitución, cumplimiento legal y operación de la empresa.
+
+## Punto de entrada
+
+**Empieza siempre por el [ÍNDICE MAESTRO](00_Control_Documental/INDICE_MAESTRO.md).** Ahí se explica dónde está cada documento, cuál es su estado y qué debe consultarse primero.
 
 ## Estado del proyecto
 
 - **Etapa:** preparación y organización documental.
-- **Actividad prevista:** comercio variado, mayorista y minorista, con tienda física, almacén y ventas por canales digitales.
+- **Actividad prevista:** comercio variado, mayorista y minorista, con tienda física, almacén y ventas digitales.
 - **Abastecimiento inicial:** compras a proveedores dentro de Cuba.
-- **Segunda etapa prevista:** importación directa, sujeta a autorización, objeto social, régimen aduanero, comercio exterior y demás requisitos vigentes.
-- **Local:** propio; dirección y documentación registral pendientes de incorporar.
-- **Socios:** se ha indicado un socio único.
-- **Nombre comercial:** pendiente de decisión. “VANTEX GLOBAL” fue una propuesta, no una denominación aprobada.
-- **Capital de trabajo orientativo:** menos de 5.000 USD equivalentes. Esta cifra es una referencia de planificación y **no** constituye ni determina el capital social legal.
+- **Segunda etapa:** importación directa, solo después de confirmar la vía legal y las autorizaciones.
+- **Local:** propio; falta incorporar dirección y documentación registral.
+- **Socios:** un socio único, según la información aportada.
+- **Nombre:** pendiente. “VANTEX GLOBAL” fue una sugerencia, no un nombre elegido ni aprobado.
+- **Capital de trabajo orientativo:** menos de 5.000 USD equivalentes. No es capital social ni sustituye su determinación legal.
 
-## Cómo usar este repositorio
+## Estructura oficial de carpetas
 
-1. Consultar primero [el control documental](00_Control_Documental/README.md) y el [inventario de documentos y pendientes de descarga](00_Control_Documental/Inventario_y_Pendientes_de_Descarga.md).
-2. Consultar [el registro de legislación](02_Legislacion_Cubana/Registro_de_Normas.md) antes de tomar decisiones regulatorias.
-3. Mantener los documentos con uno de estos estados: **BORRADOR**, **EN_REVISION**, **APROBADO** o **PRESENTADO**.
-4. Registrar para cada norma su número, fecha, Gaceta, identificador GOC, enlace al original oficial, modificaciones, vigencia verificada y fecha de revisión.
-5. No sustituir originales oficiales por resúmenes, artículos periodísticos o transcripciones de terceros.
+| Carpeta | Contenido |
+|---|---|
+| [00_Control_Documental](00_Control_Documental/README.md) | Índice maestro, inventario, estados, pendientes y reglas de archivo |
+| [01_Constitucion_Legal](01_Constitucion_Legal/README.md) | Constitución, socios, domicilio, estatutos, solicitudes y registros |
+| [02_Legislacion_Cubana](02_Legislacion_Cubana/README.md) | Gacetas originales, fichas de normas y registro de legislación |
+| [03_Identidad_Corporativa](03_Identidad_Corporativa/README.md) | Denominación, marca, logotipo e identidad visual |
+| [04_Plan_Financiero](04_Plan_Financiero/README.md) | Capital social, presupuesto, flujo de caja, costos e impuestos |
+| [05_Compras_Proveedores](05_Compras_Proveedores/README.md) | Proveedores nacionales, compras, facturas y trazabilidad |
+| [06_Importaciones](06_Importaciones/README.md) | Preparación y ruta legal para importación futura |
+| [07_Tienda_Almacen](07_Tienda_Almacen/README.md) | Local, almacén, actividad comercial y cumplimiento operativo |
+| [08_Comercio_Electronico](08_Comercio_Electronico/README.md) | Ventas online, pagos, entregas y atención al cliente |
+| [09_Plan_de_Negocios](09_Plan_de_Negocios/README.md) | Proyecto empresarial y planificación general |
 
-## Estructura
+## Reglas para evitar documentos dispersos
 
-- `00_Control_Documental/` — criterios, estados y pendientes.
-- `01_Constitucion_Legal/` — constitución, estatutos, socios y trámites.
-- `02_Legislacion_Cubana/` — normas y control de vigencia.
-- `03_Identidad_Corporativa/` — nombre, marca, logotipo y eslogan.
-- `04_Plan_Financiero/` — capital, presupuesto, contabilidad e impuestos.
-- `05_Compras_Proveedores/` — abastecimiento nacional y evaluación de proveedores.
-- `06_Importaciones/` — preparación para importación directa.
-- `07_Tienda_Almacen/` — local, almacén, licencias y operaciones.
-- `08_Comercio_Electronico/` — ventas digitales, pagos y atención al cliente.
-- `09_Plan_de_Negocios/` — proyecto empresarial y planificación.
+1. Cada documento de trabajo debe tener una sola ubicación principal, dentro de la carpeta temática correspondiente.
+2. Los índices y README enlazan documentos; no se crean copias del mismo contenido en varias carpetas.
+3. Los originales oficiales se conservan sin editar en `02_Legislacion_Cubana/Gacetas/`.
+4. Las fichas de lectura y análisis se guardan en `02_Legislacion_Cubana/Normas/`; no sustituyen a los originales.
+5. Todo documento debe indicar estado: **BORRADOR**, **EN_REVISION**, **APROBADO** o **PRESENTADO**.
+6. Los documentos personales, bancarios y credenciales no deben publicarse en el repositorio sin necesidad y medidas de protección.
+7. Si un documento cambia de carpeta, actualizar los enlaces del índice y de los documentos que lo citan.
 
-## Advertencia jurídica
+## Advertencia
 
-La legislación cubana cambia y puede ser modificada, derogada o concordada. El registro jurídico de este repositorio es una herramienta de trabajo, no un dictamen legal. La fuente primaria de publicación es la [Gaceta Oficial de la República de Cuba](https://www.gacetaoficial.gob.cu/). El repositorio ya contiene nueve PDF de Gacetas (2024-O78 y 2026-ES12, O62, O69, O71, O73, O78, O83 y O95). La Gaceta 78/2026 incluye el nuevo Código de Trabajo y normas complementarias laborales. La Gaceta Ordinaria 73/2026 ya está archivada como `goc-2026-o73_0.pdf`; su contenido y correspondencia con el sumario aún deben cotejarse. Consultar el inventario de pendientes; tener un PDF archivado no equivale a haber cotejado su vigencia y alcance.
+La información jurídica es una herramienta de trabajo y debe cotejarse con la Gaceta Oficial y las autoridades competentes antes de tomar decisiones. La presencia de un PDF en el repositorio no significa que su texto, anexos, autenticidad o vigencia hayan sido revisados integralmente.
 
-## Última actualización
-
-28 de noviembre de 2026 (verificación del árbol: nueve PDF de Gacetas).
+**Última reorganización:** 28 de noviembre de 2026.

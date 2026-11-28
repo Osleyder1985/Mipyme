@@ -1,30 +1,36 @@
 # Control documental
 
-**Estado:** APROBADO como procedimiento interno inicial  
-**Fecha de creación:** 28-11-2026
+**Función:** administrar el índice, el inventario, los estados y las tareas pendientes del expediente.
+
+## Documentos de control
+
+- [Índice maestro](INDICE_MAESTRO.md) — punto único de entrada y mapa de todas las carpetas.
+- [Inventario de Gacetas y pendientes](Inventario_y_Pendientes_de_Descarga.md) — control de originales oficiales y tareas de comprobación.
 
 ## Estados documentales
 
 - **BORRADOR:** contenido inicial, incompleto o sujeto a cambios.
-- **EN_REVISION:** pendiente de comprobación jurídica, contable, técnica o aprobación del titular.
-- **APROBADO:** revisado y aceptado internamente para su uso.
-- **PRESENTADO:** entregado formalmente a una autoridad o entidad. Indicar fecha, organismo y comprobante.
+- **EN_REVISION:** pendiente de comprobación jurídica, contable, técnica o aprobación interna.
+- **APROBADO:** revisado y aceptado internamente para su uso; no implica aprobación estatal.
+- **PRESENTADO:** entregado formalmente a una autoridad o entidad. Registrar fecha, organismo y comprobante.
+- **ARCHIVO_OFICIAL:** original recibido o descargado de una fuente oficial y conservado sin editar.
 
 ## Reglas
 
-1. Conservar el archivo original recibido de una autoridad sin editarlo.
-2. Guardar las versiones de trabajo por separado y registrar su fuente.
-3. Para cada norma, anotar Gaceta, número, fecha, páginas e identificador GOC.
-4. No marcar una norma como vigente solo porque aparezca en una página de terceros.
-5. Registrar las modificaciones y derogaciones expresas y comprobar si existen disposiciones posteriores.
-6. No subir contraseñas, tokens, datos bancarios, números de identidad ni documentos personales sin necesidad y medidas de protección.
+1. Mantener una sola ubicación principal por documento.
+2. Enlazar los documentos desde los índices; evitar copias del mismo contenido.
+3. Conservar los originales oficiales en `02_Legislacion_Cubana/Gacetas/`.
+4. Guardar los análisis en la carpeta temática correspondiente.
+5. Registrar fuente, fecha de revisión, estado y pendientes.
+6. No subir contraseñas, tokens, datos bancarios ni documentos personales innecesarios.
+7. Antes de crear un documento nuevo, comprobar si ya existe uno sobre el asunto.
 
-## Pendientes prioritarios
+## Pendientes generales
 
-- [ ] Confirmar denominación y forma societaria definitiva.
-- [ ] Incorporar dirección y documentos del inmueble.
-- [ ] Confirmar actividad económica y alcance mayorista/minorista.
-- [ ] Verificar requisitos municipales de constitución y licencias.
-- [ ] Obtener originales PDF de la Gaceta Oficial de las normas registradas.
-- [ ] Confirmar obligaciones tributarias, laborales, bancarias y de seguridad social.
-- [ ] Confirmar requisitos específicos para importación directa.
+- Confirmar denominación y forma societaria definitiva.
+- Incorporar dirección y documentación del inmueble con protección de datos.
+- Confirmar actividad económica y alcance mayorista/minorista.
+- Verificar requisitos municipales de constitución y licencias.
+- Cotejar los PDF de Gacetas y las disposiciones que afectan al negocio.
+- Confirmar obligaciones tributarias, laborales, bancarias y de seguridad social.
+- Confirmar requisitos específicos para importación directa.

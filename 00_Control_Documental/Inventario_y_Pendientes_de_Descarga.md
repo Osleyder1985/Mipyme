@@ -6,31 +6,31 @@
 
 ## 1. Gacetas PDF que ya están en el repositorio
 
-Los nueve PDF siguientes están guardados en la raíz del repositorio. No deben volver a descargarse; lo pendiente es cotejar el contenido, sumario, páginas e identificadores GOC y, cuando corresponda, enlazarlos desde las fichas individuales.
+Los nueve PDF siguientes están guardados en `02_Legislacion_Cubana/Gacetas/` del repositorio. No deben volver a descargarse; lo pendiente es cotejar el contenido, sumario, páginas e identificadores GOC y, cuando corresponda, enlazarlos desde las fichas individuales.
 
 | Archivo existente | Edición | Utilidad principal |
 |---|---|---|
-| `goc-2024-o78_0.pdf` | Gaceta Ordinaria 78/2024 | Texto base del régimen de MIPYMES (DL 88/2024), CNA y TCP; localizar también DL 91/2024. |
-| `goc-2026-es12.pdf` | Gaceta Especial 12/2026 | Texto anotado y concordado del DL 88/2024 (GOC-2026-496-ES12) y textos concordados de DL 89 y 90. |
-| `goc-2026-o62.pdf` | Gaceta Ordinaria 62/2026 | Decreto 160/2026: actividades no autorizadas o condicionadas. |
-| `goc-2026-o69_0.pdf` | Gaceta Ordinaria 69/2026 | DL 129/2026, Decreto 167/2026, Decreto 168/2026 y resoluciones MINCIN 15, 23, 24 y 25/2026. |
-| `goc-2026-o71_0.pdf` | Gaceta Ordinaria 71/2026 | DL 133/2026, Resolución 98/2026 BCC y Resolución 2/2026 INANE. |
-| `goc-2026-o73_0.pdf` | Gaceta Ordinaria 73/2026 | Resolución 126/2026 MINCEX sobre facultades, nomenclaturas de comercio exterior y permisos eventuales; además contiene otras normas sectoriales. |
-| `goc-2026-o78.pdf` | Gaceta Ordinaria 78/2026 | Ley 189/2026, Código de Trabajo; Decreto 179/2026; resoluciones 57, 59 y 116/2026, entre otras. |
-| `goc-2026-o83.pdf` | Gaceta Ordinaria 83/2026 | DL 132/2026, Resolución 197/2026 MFP y Resolución 340/2026 Aduana. |
-| `goc-2026-o95.pdf` | Gaceta Ordinaria 95/2026 | Resolución 208/2026 MFP sobre incentivos fiscales de finalidad social. |
+| [`goc-2024-o78_0.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2024-o78_0.pdf) | Gaceta Ordinaria 78/2024 | Texto base del régimen de MIPYMES (DL 88/2024), CNA y TCP; localizar también DL 91/2024. |
+| [`goc-2026-es12.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-es12.pdf) | Gaceta Especial 12/2026 | Texto anotado y concordado del DL 88/2024 (GOC-2026-496-ES12) y textos concordados de DL 89 y 90. |
+| [`goc-2026-o62.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o62.pdf) | Gaceta Ordinaria 62/2026 | Decreto 160/2026: actividades no autorizadas o condicionadas. |
+| [`goc-2026-o69_0.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o69_0.pdf) | Gaceta Ordinaria 69/2026 | DL 129/2026, Decreto 167/2026, Decreto 168/2026 y resoluciones MINCIN 15, 23, 24 y 25/2026. |
+| [`goc-2026-o71_0.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o71_0.pdf) | Gaceta Ordinaria 71/2026 | DL 133/2026, Resolución 98/2026 BCC y Resolución 2/2026 INANE. |
+| [`goc-2026-o73_0.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o73_0.pdf) | Gaceta Ordinaria 73/2026 | Resolución 126/2026 MINCEX sobre facultades, nomenclaturas de comercio exterior y permisos eventuales; además contiene otras normas sectoriales. |
+| [`goc-2026-o78.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o78.pdf) | Gaceta Ordinaria 78/2026 | Ley 189/2026, Código de Trabajo; Decreto 179/2026; resoluciones 57, 59 y 116/2026, entre otras. |
+| [`goc-2026-o83.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o83.pdf) | Gaceta Ordinaria 83/2026 | DL 132/2026, Resolución 197/2026 MFP y Resolución 340/2026 Aduana. |
+| [`goc-2026-o95.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o95.pdf) | Gaceta Ordinaria 95/2026 | Resolución 208/2026 MFP sobre incentivos fiscales de finalidad social. |
 
 **Precaución con los números:** la Gaceta Ordinaria 78/2024 no es la Gaceta Ordinaria 78/2026. Son dos ediciones distintas.
 
 ## 2. Pendiente inmediato de revisión: comercio exterior e importación
 
-- [x] **Gaceta Oficial Ordinaria 73/2026, de 03-09-2026**, localizada en la raíz como `goc-2026-o73_0.pdf` (608.040 bytes). Contiene la Resolución 126/2026 del MINCEX (GOC-2026-487-O73).
+- [x] **Gaceta Oficial Ordinaria 73/2026, de 03-09-2026**, localizada en `02_Legislacion_Cubana/Gacetas/` como [`goc-2026-o73_0.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o73_0.pdf) (608.040 bytes). Contiene la Resolución 126/2026 del MINCEX (GOC-2026-487-O73).
 - [ ] Cotejar el PDF archivado con el sumario y texto de la edición; extraer sus 65 páginas, comprobar que la Resolución 126/2026 y su anexo están completos y registrar la fuente oficial.
 - [ ] Estudiar la Resolución 126/2026: no concede facultades automáticamente a toda Mipyme. Se aplica a personas jurídicas facultadas; prevé requisitos de procedimientos de trabajo, personal calificado y acreditación de personalidad jurídica y NIT mediante VUCE.
 
 ### Verificación laboral — ya está descargada
 
-- [x] **Gaceta Oficial Ordinaria 78/2026, de 18-09-2026**, archivo `goc-2026-o78.pdf` (2.079.801 bytes).
+- [x] **Gaceta Oficial Ordinaria 78/2026, de 18-09-2026**, archivo [`goc-2026-o78.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o78.pdf) (2.079.801 bytes).
   - Ley 189/2026, Código de Trabajo — GOC-2026-540-O78.
   - Decreto 179/2026, régimen de contravenciones y sanciones en materia de trabajo y seguridad social — GOC-2026-541-O78.
   - También contiene, entre otras, Resolución 57/2026 (seguridad y salud en el trabajo, GOC-2026-551-O78), Resolución 59/2026 (modelos e informaciones complementarios al Código, GOC-2026-553-O78) y Resolución 116/2026 (exámenes médicos ocupacionales, GOC-2026-550-O78).
@@ -63,8 +63,8 @@ Los nueve PDF siguientes están guardados en la raíz del repositorio. No deben 
 
 ## 3. Hallazgos de organización y correcciones pendientes
 
-1. Los PDF están en la raíz, mientras que las fichas están en `02_Legislacion_Cubana/Normas/`. Conviene enlazar cada ficha al PDF correspondiente; cualquier reorganización debe hacerse conservando los originales y verificando las copias.
-2. La revisión actual confirma nueve PDF en la rama `main`, incluida la Gaceta 73/2026 (`goc-2026-o73_0.pdf`) y la Gaceta 78/2026 (`goc-2026-o78.pdf`).
+1. Los PDF están en `02_Legislacion_Cubana/Gacetas/`, mientras que las fichas están en `02_Legislacion_Cubana/Normas/`. Conviene enlazar cada ficha al PDF correspondiente; cualquier reorganización debe hacerse conservando los originales y verificando las copias.
+2. La revisión actual confirma nueve PDF en `02_Legislacion_Cubana/Gacetas/`, incluida la Gaceta 73/2026 ([`goc-2026-o73_0.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o73_0.pdf)) y la Gaceta 78/2026 ([`goc-2026-o78.pdf`](../02_Legislacion_Cubana/Gacetas/goc-2026-o78.pdf)).
 3. El inventario y el registro jurídico deben reflejar nueve ediciones archivadas. La presencia del PDF 73 no acredita por sí sola que esté íntegro o que se haya cotejado contra el original oficial.
 4. La Resolución 197/2026 no es una norma general para importar mercancías comercialmente como MIPYME; se refiere a personas naturales que viajan y optan por importaciones comerciales. Se debe evitar una interpretación errónea.
 5. La Resolución 208/2026 prevé incentivos condicionados a inversiones/donaciones sociales y a actividades fundamentalmente sociales. No asumir que una MIPYME de comercio variado reúne los requisitos.
