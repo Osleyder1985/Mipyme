@@ -3,7 +3,7 @@
 **Estado del registro:** EN_REVISION  
 **Corte de investigación:** 28-11-2026
 
-**Inventario físico del repositorio revisado:** se localizaron ocho PDF de Gacetas en la raíz: GOC-2024-O78, GOC-2026-ES12, GOC-2026-O62, GOC-2026-O69, GOC-2026-O71, GOC-2026-O78, GOC-2026-O83 y GOC-2026-O95. La Gaceta 78/2026 está archivada como `goc-2026-o78.pdf` (2.079.801 bytes). La Gaceta Ordinaria 73/2026 no aparece en el árbol y debe incorporarse para estudiar la Resolución 126/2026 del MINCEX.  
+**Inventario físico del repositorio revisado:** se localizaron nueve PDF de Gacetas en la raíz: GOC-2024-O78, GOC-2026-ES12, GOC-2026-O62, GOC-2026-O69, GOC-2026-O71, GOC-2026-O73, GOC-2026-O78, GOC-2026-O83 y GOC-2026-O95. La Gaceta 73/2026 está archivada como `goc-2026-o73_0.pdf` (608.040 bytes) y la Gaceta 78/2026 como `goc-2026-o78.pdf` (2.079.801 bytes). El cotejo integral de ambos archivos y su correspondencia con los originales oficiales sigue pendiente.  
 **Fuente primaria que debe prevalecer:** Gaceta Oficial de la República de Cuba — https://www.gacetaoficial.gob.cu/
 
 > **Advertencia:** la identificación bibliográfica y las referencias de abajo sirven para orientar la descarga y revisión. Salvo que se indique expresamente, el PDF original oficial aún no está archivado ni se ha completado una comprobación integral de vigencia, modificaciones y normas complementarias. No usar este inventario como certificación jurídica.
@@ -13,6 +13,7 @@
 | Norma | Publicación identificada | Materia y relevancia | Estado documental |
 |---|---|---|---|
 | Decreto-Ley 88/2024, texto anotado y concordado | Gaceta Especial No. 12, 07-09-2026; GOC-2026-496-ES12 | Régimen de MIPYMES y empresas privadas con más de 100 trabajadores. Consultar esta versión concordada junto con las modificaciones posteriores que pudieran existir. | PDF Gaceta Especial 12 archivado en raíz; cotejo de páginas y texto pendiente |
+| Resolución 126/2026 del MINCEX | Gaceta Ordinaria No. 73, 03-09-2026; GOC-2026-487-O73 | Procedimiento para concesión de facultades de comercio exterior, nomenclaturas de importación/exportación y permisos eventuales. Se aplica a personas jurídicas facultadas; exige procedimientos de trabajo, personal calificado y acreditación de personalidad jurídica/NIT por VUCE. Deroga Resolución 38/2023. | PDF Gaceta 73 archivado en raíz; cotejo integral pendiente |
 | Decreto-Ley 133/2026 | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-475-O71 | Modifica los decretos-leyes 88, 89 y 90 de 2024. | PDF Gaceta 71 archivado en raíz; cotejo pendiente |
 | Resolución 2/2026 del Instituto Nacional de Actores Económicos No Estatales | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-478-O71 | Procedimiento de creación, fusión, escisión y extinción de MIPYMES, empresas privadas de más de 100 trabajadores y cooperativas no agropecuarias. | PDF Gaceta 71 archivado en raíz; cotejo pendiente |
 | Resolución 98/2026 del Banco Central de Cuba | Gaceta Ordinaria No. 71, 02-09-2026; GOC-2026-476-O71 | Depósito a la vista del capital inicial para constitución de empresas; comprobar texto, plazos y alcance. | PDF Gaceta 71 archivado en raíz; cotejo pendiente |
@@ -34,7 +35,7 @@
 | Resolución 57/2026 del MTSS | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-551-O78 | Reglamento sobre gestión de seguridad y salud en el trabajo. | PDF Gaceta 78/2026 archivado; determinar obligaciones aplicables al establecimiento y almacén |
 | Resolución 59/2026 del MTSS | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-553-O78 | Modelos e informaciones que complementan el Código de Trabajo. | PDF Gaceta 78/2026 archivado; identificar formularios y registros aplicables |
 | Resolución 116/2026 del MINSAP | Gaceta Ordinaria No. 78, 18-09-2026; GOC-2026-550-O78 | Actividades que requieren exámenes médicos de salud ocupacional para los trabajadores. | PDF Gaceta 78/2026 archivado; revisar si los puestos y actividades de la Mipyme están incluidos |
-| Resolución 126/2026 del MINCEX | Gaceta Ordinaria No. 73, 03-09-2026; GOC-2026-487-O73 | Procedimiento para facultades de comercio exterior, nomenclaturas de importación/exportación y permisos eventuales. Aplica a personas jurídicas facultadas; exige procedimiento de trabajo, personal calificado y acreditación de personalidad jurídica/NIT mediante VUCE. Deroga Resolución 38/2023. | **FALTA DESCARGAR Gaceta 73/2026**
+| Resolución 126/2026 del MINCEX | Gaceta Ordinaria No. 73, 03-09-2026; GOC-2026-487-O73 | Procedimiento para facultades de comercio exterior, nomenclaturas de importación/exportación y permisos eventuales. Aplica a personas jurídicas facultadas; exige procedimientos de trabajo, personal calificado y acreditación de personalidad jurídica/NIT mediante VUCE. Deroga Resolución 38/2023. | PDF Gaceta 73 archivado en raíz (`goc-2026-o73_0.pdf`); cotejo integral pendiente
 
 ## Fuentes de localización consultadas
 
@@ -53,9 +54,9 @@ Las siguientes fuentes son índices, repositorios o transcripciones de terceros.
 
 ## Tareas jurídicas pendientes
 
-- [x] Localizar y archivar en la raíz del repositorio los PDF de las Gacetas 2024-O78, 2026-ES12, 2026-O62, 2026-O69, 2026-O71, 2026-O83 y 2026-O95; cotejar que sean las ediciones correctas.
+- [x] Localizar en la raíz los PDF de las Gacetas 2024-O78, 2026-ES12, 2026-O62, 2026-O69, 2026-O71, 2026-O73, 2026-O78, 2026-O83 y 2026-O95; cotejar que sean las ediciones correctas.
 - [x] Descargar y archivar la Gaceta Ordinaria 78/2026 (18-09-2026), archivo `goc-2026-o78.pdf`; incluye Ley 189/2026, Decreto 179/2026 y normas complementarias laborales.
-- [ ] Descargar y archivar la Gaceta Ordinaria 73/2026 (03-09-2026), que contiene la Resolución 126/2026 del MINCEX sobre facultades de comercio exterior y nomenclaturas de mercancías.
+- [x] Localizar en el árbol de `main` la Gaceta Ordinaria 73/2026 (`goc-2026-o73_0.pdf`, 608.040 bytes), que contiene la Resolución 126/2026 del MINCEX. Pendiente cotejar integridad, sumario, páginas, anexos y origen oficial.
 - [ ] Comprobar cada identificador GOC, páginas, fecha de publicación y entrada en vigor.
 - [ ] Leer anexos del Decreto 160/2026 y determinar si el comercio de las mercancías previstas está permitido o condicionado.
 - [ ] Confirmar el procedimiento municipal y el régimen transitorio de aprobación de MIPYMES.
@@ -111,13 +112,13 @@ Se han creado fichas de lectura y seguimiento en la carpeta `Normas/`. Son resú
 
 ## Precisión sobre las fuentes y el estado de descarga
 
-Se consultaron índices y textos reproducidos por vLex, Cibercuba y Directorio Cubano para localizar normas, fechas, identificadores y contenido. Son fuentes secundarias. El portal oficial de la Gaceta Oficial no fue accesible en esta sesión mediante la consulta web automatizada. El árbol de GitHub confirma que ocho archivos PDF de Gacetas están archivados, incluida la edición 78/2026; la presencia del archivo no equivale a haber cotejado íntegramente su contenido, autenticidad, páginas, entrada en vigor y vigencia.
+Se consultaron índices y textos reproducidos por vLex, Cibercuba y Directorio Cubano para localizar normas, fechas, identificadores y contenido. Son fuentes secundarias. El portal oficial de la Gaceta Oficial no fue accesible en esta sesión mediante la consulta web automatizada. El árbol de GitHub confirma que nueve archivos PDF de Gacetas están archivados, incluidas las ediciones 73/2026 y 78/2026; la presencia del archivo no equivale a haber cotejado íntegramente su contenido, autenticidad, páginas, entrada en vigor y vigencia.
 
 La Gaceta Oficial No. 71/2026 confirma en su sumario los códigos GOC-2026-475-O71 (Decreto-Ley 133), GOC-2026-476-O71 (Resolución 98) y GOC-2026-478-O71 (Resolución 2). La Gaceta Especial No. 12/2026 confirma el código GOC-2026-496-ES12 para el texto concordado del Decreto-Ley 88.
 
 ## Próxima fase de investigación
 
-- [ ] Incorporar Gaceta Ordinaria 73/2026 (`goc-2026-o73.pdf` o nombre equivalente verificado), que contiene la Resolución 126/2026 del MINCEX sobre facultades y nomenclaturas de comercio exterior.
+- [ ] Cotejar el archivo `goc-2026-o73_0.pdf` con el sumario y texto oficial; comprobar que contiene íntegramente la Resolución 126/2026 y su Anexo Único.
 
 - [ ] Obtener desde la Gaceta Oficial los PDF oficiales y conservarlos sin alteración.
 - [ ] Revisar régimen tributario aplicable a MIPYMES y cambios posteriores de 2026.
